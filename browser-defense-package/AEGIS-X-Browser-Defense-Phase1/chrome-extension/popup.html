@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AEGIS-X Browser Defense</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <div class="shield">AX</div>
+    <div>
+      <h1>AEGIS-X</h1>
+      <p>Browser Defense · Phase 1</p>
+    </div>
+  </header>
+  <section class="assessment">
+    <div class="row"><span>Latest URL assessment</span><span id="level" class="pill">No data</span></div>
+    <div id="score" class="score">—<small>/100</small></div>
+    <div id="host" class="host">Visit a website to assess its URL.</div>
+    <ul id="reasons" class="reasons"><li>URL checks run locally in the extension.</li></ul>
+    <p id="checkedAt" class="muted"></p>
+  </section>
+  <section class="controls">
+    <label class="toggle-row" for="adBlocking">
+      <span><strong>Basic ad/tracker rules</strong><small>Uses a small, bundled domain list.</small></span>
+      <input id="adBlocking" type="checkbox">
+    </label>
+    <div id="adStatus" class="muted"></div>
+  </section>
+  <section class="backend">
+    <div class="row"><strong>AEGIS-X API</strong><button id="checkApi" type="button">Check</button></div>
+    <p id="apiStatus" class="muted">Not checked</p>
+    <a href="http://127.0.0.1:8000/docs" target="_blank" rel="noreferrer">Open local API docs</a>
+  </section>
+  <footer>Heuristic indicators are not proof of a malicious site. No full URL paths, query strings, or page contents are sent to the local API.</footer>
+  <script src="popup.js"></script>
+</body>
+</html>

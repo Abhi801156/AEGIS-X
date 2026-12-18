@@ -1,0 +1,23 @@
+﻿# Sensitive credentials
+.env
+.env.*
+credentials.json
+token.json
+*.pem
+*.key
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+logs/
+*.db
+
+__pycache__/
+*.pyc
+logs/
+*.db

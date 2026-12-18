@@ -1,0 +1,13 @@
+# Paste these two small changes into C:\Users\HP\AEGIS-X\api\main.py.
+# Do not replace your entire main.py.
+
+# 1) Add this with the other imports:
+from api.browser_defense import router as browser_defense_router
+
+# 2) After the existing app.add_middleware(CORSMiddleware, ...) block:
+app.include_router(browser_defense_router)
+
+# 3) Add the loaded extension's exact origin to the existing allow_origins list.
+# In chrome://extensions, copy its ID, then add this to the list:
+"chrome-extension://PASTE_EXTENSION_ID_HERE",
+# Replace PASTE_EXTENSION_ID_HERE with the real ID, without angle brackets.

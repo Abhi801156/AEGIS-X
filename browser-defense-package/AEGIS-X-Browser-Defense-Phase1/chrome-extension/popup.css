@@ -1,0 +1,27 @@
+:root { color-scheme: dark; font-family: Segoe UI, Arial, sans-serif; background: #071821; color: #e7f4fb; }
+* { box-sizing: border-box; }
+body { width: 360px; margin: 0; padding: 16px; background: linear-gradient(150deg, #08212b, #06141d 80%); }
+header { display: flex; align-items: center; gap: 10px; padding-bottom: 13px; border-bottom: 1px solid #19404e; }
+.shield { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 12px; font-weight: 800; color: #04202b; background: #45ddd4; }
+h1 { font-size: 16px; letter-spacing: .5px; margin: 0; }
+header p { margin: 3px 0 0; color: #85a7bc; font-size: 11px; }
+.assessment, .controls, .backend { margin-top: 13px; border: 1px solid #1c4655; background: rgba(13, 42, 54, .78); border-radius: 12px; padding: 12px; }
+.row { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.row span:first-child { color: #8bacc0; font-size: 11px; }
+.pill { padding: 4px 8px; border-radius: 999px; background: #213944; font-size: 10px; font-weight: 800; }
+.pill.low { color: #67e8b5; } .pill.medium { color: #f9c86b; } .pill.high, .pill.critical { color: #ff8f8f; }
+.score { margin-top: 9px; font-size: 32px; line-height: 1.1; font-weight: 800; }
+.score small { font-size: 12px; color: #86a9be; margin-left: 3px; }
+.host { margin-top: 6px; color: #d8eff8; font-size: 12px; overflow-wrap: anywhere; }
+.reasons { padding-left: 18px; margin: 9px 0 0; color: #b7d3e2; font-size: 11px; line-height: 1.5; }
+.reasons li + li { margin-top: 4px; }
+.muted { color: #7f9eb1; font-size: 10px; line-height: 1.45; }
+.toggle-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; cursor: pointer; }
+.toggle-row strong { display: block; font-size: 12px; }
+.toggle-row small { display: block; margin-top: 4px; color: #86a8ba; font-size: 10px; }
+input[type=checkbox] { accent-color: #3ad5cb; width: 17px; height: 17px; }
+button { border: 1px solid #286070; background: #133542; color: #e6f6fc; border-radius: 7px; padding: 6px 9px; cursor: pointer; font-size: 10px; }
+button:hover { border-color: #45ddd4; }
+a { color: #45ddd4; font-size: 11px; text-decoration: none; }
+a:hover { text-decoration: underline; }
+footer { color: #65869b; font-size: 9px; line-height: 1.5; margin-top: 12px; padding: 0 2px; }

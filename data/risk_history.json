@@ -1,0 +1,6053 @@
+[
+    {
+        "event_id": "695958ec-422f-4ec7-859e-d4704376326b",
+        "timestamp": "2026-11-26T06:02:08.330755+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 88,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "5e4769da-09fd-422d-bae4-3a057437982a",
+        "timestamp": "2026-11-26T06:02:10.356050+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "b98d480a-1b09-4c2e-a446-bdbcc48c0f05",
+        "timestamp": "2026-11-26T06:02:10.357762+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "b0f1e1e3-9570-4421-b740-19d5f36e240c",
+        "timestamp": "2026-11-26T06:02:10.358502+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 20,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "4799a7c1-1366-4cb6-9b24-8f341fb06c3b",
+        "timestamp": "2026-11-26T06:02:10.359261+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "050b224d-c506-4110-9bc4-0f11cb0fd562",
+        "timestamp": "2026-11-26T06:02:10.359933+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "93b7c70d-9ff9-4c66-9dad-4c88f3a72724",
+        "timestamp": "2026-11-26T06:02:11.058614+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "8b795901-2c0f-4777-ba34-38cd91db827e",
+        "timestamp": "2026-11-26T06:02:12.370693+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "ed2fa4c2-8732-41ae-a35c-b26832f151cd",
+        "timestamp": "2026-11-26T06:02:12.379893+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "320589cc-66e7-4b74-bb57-6ccc53e1e178",
+        "timestamp": "2026-11-26T06:02:12.389257+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "ef8ef258-21d6-4ceb-81e8-a45e9abe3f49",
+        "timestamp": "2026-11-26T06:02:12.399049+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "DECREASING",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "e4fc57fe-7119-45d3-8ca3-84b45a0c6922",
+        "timestamp": "2026-11-26T06:02:14.421943+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "d864aaad-7722-42b7-968f-d9f5394b94ec",
+        "timestamp": "2026-11-26T06:02:14.433441+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "d2ddbde1-b211-4c37-bdb5-ea56d6ce0a61",
+        "timestamp": "2026-11-26T06:02:17.237665+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "7739dec4-4770-48a1-bab6-18a54520eb72",
+        "timestamp": "2026-11-26T06:02:18.456670+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "74620976-1ecd-4cc9-a044-a3c223631753",
+        "timestamp": "2026-11-26T06:02:18.457633+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "03a9ab46-6379-4c7c-b5a5-c10d369ad40f",
+        "timestamp": "2026-11-26T06:02:20.468270+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "c5f51dbe-6849-4500-ad46-7279cbb0ce8b",
+        "timestamp": "2026-11-26T06:02:20.488003+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "be68ca28-f3c3-4aab-88e9-ebe7f224197d",
+        "timestamp": "2026-11-26T06:02:20.516836+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "830c9499-42e8-44a4-ae3c-ed90afdad5a8",
+        "timestamp": "2026-11-26T06:02:20.526512+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "991124b5-289f-422c-960b-0a1f0d759d93",
+        "timestamp": "2026-11-26T06:02:20.534052+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "259a6a86-ae82-47a2-84c8-e548bdc682f7",
+        "timestamp": "2026-11-26T06:02:24.554158+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "3616ac71-beba-48bb-8219-15d0bb1c1a35",
+        "timestamp": "2026-11-26T06:02:25.407295+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "2b51a29f-d2f8-4068-a162-c71084296e34",
+        "timestamp": "2026-11-26T06:02:25.533132+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "ca866899-43d4-4dbf-a1ee-365afcd3565f",
+        "timestamp": "2026-11-26T06:02:25.824599+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "946a998a-65d8-4dc3-8306-a449dd2ba936",
+        "timestamp": "2026-11-26T06:02:25.987879+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "d06174f0-3156-42e8-87bb-a9222e95cfeb",
+        "timestamp": "2026-11-26T06:02:26.106139+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "57521bdc-8d4b-40a2-b16f-ad8a19d3e6d0",
+        "timestamp": "2026-11-26T06:02:26.251267+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "2cd7a3b9-9b24-4dc9-bc38-0d4a92640b11",
+        "timestamp": "2026-11-26T06:02:26.579564+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "5316b420-80ac-4e5a-adc4-f902ac4c9e25",
+        "timestamp": "2026-11-26T06:02:26.590380+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "0f517d43-fe7c-4204-b404-16739c4bf754",
+        "timestamp": "2026-11-26T06:02:26.596805+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "a39f7c28-9c05-4a99-970b-d2bf9172266e",
+        "timestamp": "2026-11-26T06:02:26.601424+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "3a6338d2-9a04-4ca4-b34f-48fcb7943794",
+        "timestamp": "2026-11-26T06:02:28.391597+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "3fae91d3-f9a6-4265-a7ef-2f2e785e8ab0",
+        "timestamp": "2026-11-26T06:02:30.637969+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "6b7676ad-3742-43bf-915c-17e48b9dc852",
+        "timestamp": "2026-11-26T06:02:30.652450+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 88,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "46fdd323-e869-4a9b-8770-cc04d84cb87b",
+        "timestamp": "2026-11-26T06:02:30.652768+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "ea9b1112-f890-4772-ae4f-d56758dabe39",
+        "timestamp": "2026-11-26T06:02:30.919778+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "6073b8fa-42f8-436f-9b4b-6427e51eff33",
+        "timestamp": "2026-11-26T06:02:32.704050+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 23,
+        "risk_level": "LOW",
+        "detection_confidence": 65,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "404dc403-afee-47c7-9fbd-3d387b484665",
+        "timestamp": "2026-11-26T06:02:32.714009+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 75,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "8f00b3d6-6755-4db3-a616-ea370c309610",
+        "timestamp": "2026-11-26T06:02:32.726972+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "7117bba1-79f2-433c-b025-5302d148359b",
+        "timestamp": "2026-11-26T06:02:32.727678+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "df2d70cd-6f73-42cc-b65d-066a8dd53601",
+        "timestamp": "2026-11-26T06:02:32.728159+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "76d53769-aaf0-40de-9ae9-cc68f6a79382",
+        "timestamp": "2026-11-26T06:02:32.729644+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "ccb23617-d20f-4828-9f04-414ac219f289",
+        "timestamp": "2026-11-26T06:02:32.733746+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "a89f20f2-9887-4c86-b4ca-fbaa96303ca2",
+        "timestamp": "2026-11-26T06:02:32.734525+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "1eee0720-b4ad-4564-ab41-63c9640faaab",
+        "timestamp": "2026-11-26T06:02:32.735067+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 75,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "0ff1f2af-3d80-4b90-9a85-3571270618b8",
+        "timestamp": "2026-11-26T06:02:32.735607+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "7b745502-abfc-42a7-8ac0-9ee3d95c5c18",
+        "timestamp": "2026-11-26T06:02:33.089651+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "631e761b-31cd-4612-9728-4d07a90be8da",
+        "timestamp": "2026-11-26T06:02:35.309884+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "07fe8746-42f0-4d6e-91d3-f75e4093d08f",
+        "timestamp": "2026-11-26T06:03:02.347389+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "7f231764-4689-4da9-a980-4f51ff28308c",
+        "timestamp": "2026-11-26T06:03:02.373803+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "d4cc3971-069c-46f4-8827-270d71260531",
+        "timestamp": "2026-11-26T06:03:02.389470+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "b0fc9a35-1755-428e-90a9-078da6a98ff2",
+        "timestamp": "2026-11-26T06:03:02.410295+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "d9b02516-55e5-4b8b-a56f-c6b9200cea85",
+        "timestamp": "2026-11-26T06:03:02.425280+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "83d7d3fb-2df8-42f7-9e42-515a74c16fe1",
+        "timestamp": "2026-11-26T06:03:02.441201+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "e3f2af3e-a625-47a8-b3a9-62a4c07b8332",
+        "timestamp": "2026-11-26T06:03:02.445504+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "4f6b91c9-e9c6-4428-8d96-311cde2a9a14",
+        "timestamp": "2026-11-26T06:03:02.457430+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "a9890ac6-fe99-4a02-8d8d-0111dad9c298",
+        "timestamp": "2026-11-26T06:03:02.465898+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "457659e8-d00b-41bd-86be-13778acb27c8",
+        "timestamp": "2026-11-26T06:03:02.474633+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "8aa92561-db80-4017-9d01-7b9bd354e1ec",
+        "timestamp": "2026-11-26T06:03:02.493794+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "fe3c6e8a-fb5e-40ff-9824-5aba3290035f",
+        "timestamp": "2026-11-26T06:03:02.514945+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "e9ba4221-2e6e-4d94-9c31-b01e529f1788",
+        "timestamp": "2026-11-26T06:03:02.540510+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "24ab018d-253e-4ee2-ad1e-50a22df12e27",
+        "timestamp": "2026-11-26T06:56:20.837432+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 35,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing.",
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "fe1f863e-6266-4d7c-8268-a871c59f286e",
+        "timestamp": "2026-11-26T06:56:21.204584+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 36,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing.",
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "0097c769-d5e9-4cd1-a593-df580c65007c",
+        "timestamp": "2026-11-26T06:56:21.897769+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 36,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing.",
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "2b7bbc07-781c-4ebf-80c1-1d9d7e69c15f",
+        "timestamp": "2026-11-26T06:56:22.034677+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "1d492480-6683-40b6-a2a9-26c0c40c4add",
+        "timestamp": "2026-11-26T06:56:22.441353+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 21,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "DECREASING",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "3599146e-5889-471b-b9fa-92188ed13030",
+        "timestamp": "2026-11-26T06:56:22.937569+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "907493c6-a658-4743-99b6-0e723201f4a8",
+        "timestamp": "2026-11-26T06:56:23.127001+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "62c9f52c-9c05-4023-95ad-19ad6f3d61d2",
+        "timestamp": "2026-11-26T06:56:23.186044+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "d0d285ea-99a4-4739-a991-6b3b6aff8379",
+        "timestamp": "2026-11-26T06:56:23.621194+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "cb5efd91-9510-4108-900b-693b08ca51b9",
+        "timestamp": "2026-11-26T06:56:23.795655+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 20,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "DECREASING",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "31608bde-ebdd-4ea9-8a20-015ff9bcc6d9",
+        "timestamp": "2026-11-26T06:56:23.823852+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "2834f6c7-89e4-4195-bbda-34a702438d69",
+        "timestamp": "2026-11-26T06:56:23.868555+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "3b64bc3b-bcc0-4ada-bcaf-cb195a414a1f",
+        "timestamp": "2026-11-26T06:56:23.942404+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 20,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "DECREASING",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "a58d6c7d-9b37-4460-b60e-f343717dc5c5",
+        "timestamp": "2026-11-26T06:56:24.007823+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 35,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing.",
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "0464494b-cf05-4855-9a6c-a60c9709583b",
+        "timestamp": "2026-11-26T06:56:24.026103+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "37212799-cda3-4281-8b58-6efdbd7ad517",
+        "timestamp": "2026-11-26T06:56:24.026628+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "b0ce4ecc-e8c6-43ab-a752-873ba41d2a1e",
+        "timestamp": "2026-11-26T06:56:24.170497+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "c773097a-5635-40c5-9918-d5dbc46dcd34",
+        "timestamp": "2026-11-26T06:56:24.183815+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "f64c0b28-9c5a-4f1c-9012-52ba4a09050d",
+        "timestamp": "2026-11-26T06:56:24.195225+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "ebfce379-1a4c-44aa-b685-20f6ad2c3acd",
+        "timestamp": "2026-11-26T06:56:24.213954+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "b4a34eb5-4243-4308-acda-0afa3262fa26",
+        "timestamp": "2026-11-26T06:56:24.214442+00:00",
+        "event_type": "WIFI_DISCONNECTED",
+        "threat_risk": 8,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "7a4d808c-9329-41cd-8663-1b4116b6a7b3",
+        "timestamp": "2026-11-26T06:56:24.227186+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "7a556eb2-6f41-4632-ac39-09ca9d3ef320",
+        "timestamp": "2026-11-26T06:56:24.268054+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "bf4a4a83-c37f-4746-83d8-6787e659e181",
+        "timestamp": "2026-11-26T06:56:24.276412+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 20,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "DECREASING",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "62cafc79-2f71-401e-a9ad-90dc095c0f88",
+        "timestamp": "2026-11-26T06:56:25.010978+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "52c78ec1-77f5-4df9-903b-214d24cfbea9",
+        "timestamp": "2026-11-26T06:56:25.096865+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 20,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "cdd53152-f76a-4542-b7ad-532de25ec6d7",
+        "timestamp": "2026-11-26T06:56:25.214140+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "00c1298b-d290-4dc4-b0cf-b411fe48a410",
+        "timestamp": "2026-11-26T06:56:25.250690+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 35,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing.",
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "6cc52103-673c-4deb-9bd4-fa5c5b17f318",
+        "timestamp": "2026-11-26T06:56:25.530351+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "a9451fc2-f052-42f9-bb31-20e8e2425ab2",
+        "timestamp": "2026-11-26T06:56:25.988313+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "91652759-b275-4015-b321-8d5563bd1258",
+        "timestamp": "2026-11-26T06:56:26.368674+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "203cf9a7-1e6a-46f4-a7d0-57ae77b14e30",
+        "timestamp": "2026-11-26T06:56:26.639316+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "5313fc6f-4a7e-4517-9080-c1142f2c7690",
+        "timestamp": "2026-11-26T06:56:26.798609+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "3ba79043-581c-4af9-bfdf-33b680fee7c7",
+        "timestamp": "2026-11-26T06:56:26.960003+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "32f33444-774c-4f3c-a92f-a6b87b5bfd41",
+        "timestamp": "2026-11-26T06:56:27.158046+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "a0ac216d-4df9-4177-9bc6-9759f84b3de2",
+        "timestamp": "2026-11-26T06:56:27.380774+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "ec5a9ced-d3cd-436d-94ec-57284e3f7b00",
+        "timestamp": "2026-11-26T06:56:27.480892+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "92785435-78b6-4766-ba07-874e3cae928e",
+        "timestamp": "2026-11-26T06:56:27.495518+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "92c70118-2f59-415a-894d-95c8c1cc113b",
+        "timestamp": "2026-11-26T06:56:27.514402+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 35,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing.",
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "678cfbe2-ee7b-4377-9e99-e176f634dace",
+        "timestamp": "2026-11-26T06:56:27.529130+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "cfa07d41-e444-4bd6-8954-fd70ef72b2f0",
+        "timestamp": "2026-11-26T06:56:27.540732+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "f79ee247-6fc4-480d-953d-611ccfec4f9a",
+        "timestamp": "2026-11-26T06:56:27.564587+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "36492359-00cb-4f29-b4ba-fcf31b8bf681",
+        "timestamp": "2026-11-26T06:56:27.582912+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "2fc99684-e620-4225-a612-b5f70d04496e",
+        "timestamp": "2026-11-26T06:56:27.589262+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 31,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 95,
+        "trend": "STABLE",
+        "evidence": [
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "1aca5a10-13e3-412c-bec4-461f499cd82d",
+        "timestamp": "2026-11-26T06:56:27.633490+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "2148785f-49b2-4f24-a587-bf3cd6d12d80",
+        "timestamp": "2026-11-26T06:56:27.692394+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "df7dd004-e4ef-4c3c-846a-c21fca265f45",
+        "timestamp": "2026-11-26T06:56:27.704672+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 36,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing.",
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "4f0c115b-8e8a-488f-bd40-36c9c756f9e7",
+        "timestamp": "2026-11-26T06:56:27.723686+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "4fcb3634-3ba6-4d78-a0fb-35b7236a8b4f",
+        "timestamp": "2026-11-26T06:56:27.727864+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "016cbfae-68cc-4940-a9a2-c5f04789ee5e",
+        "timestamp": "2026-11-26T06:56:27.728488+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "732c7adc-e251-47f0-8994-a3acc1a1dc13",
+        "timestamp": "2026-11-26T06:56:27.729097+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 21,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "DECREASING",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "93d6e32d-f96d-4e21-a62f-354370434f73",
+        "timestamp": "2026-11-26T06:56:27.729797+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 20,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "DECREASING",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "09c69148-f62e-4067-a4e9-f5453ec76dae",
+        "timestamp": "2026-11-26T06:56:27.730967+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "55c4541d-102f-4455-8e32-fa44d3ca3851",
+        "timestamp": "2026-11-26T06:56:27.731479+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "5b8b9ebd-762d-4ab2-b295-8054dca034e1",
+        "timestamp": "2026-11-26T06:56:27.732044+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "b13a2e54-244c-41ed-a569-d8c12bf01527",
+        "timestamp": "2026-11-26T06:56:27.732646+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "7759bd2b-7074-478b-b9fd-df9dd0cb6776",
+        "timestamp": "2026-11-26T06:56:27.733314+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "43842171-aea2-430b-8e55-b2dfa5a39b35",
+        "timestamp": "2026-11-26T06:56:27.735380+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 20,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "bbe5dcc5-79bd-468c-8751-e918c83df035",
+        "timestamp": "2026-11-26T06:56:27.740612+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "41cee079-6186-43fb-bff5-c7131052879b",
+        "timestamp": "2026-11-26T06:56:27.745111+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 36,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing.",
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "af1981dd-6992-48bb-bac2-05c06e6a16c4",
+        "timestamp": "2026-11-26T06:56:27.760022+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 31,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 95,
+        "trend": "STABLE",
+        "evidence": [
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "ce280d0f-c44f-48c2-9592-c9b8256b853e",
+        "timestamp": "2026-11-26T06:56:27.760860+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "9a47cb52-8c09-4ea4-b36f-eadc4ebc4fdc",
+        "timestamp": "2026-11-26T06:56:27.762566+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "f634700c-1385-40db-8767-4245bb1aaf8d",
+        "timestamp": "2026-11-26T06:56:27.763486+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "85ca3eb0-45cc-4855-9844-262470c81391",
+        "timestamp": "2026-11-26T06:56:27.763964+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 21,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "DECREASING",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "58a03fa8-dbee-4c42-92c8-2cd8230dda3f",
+        "timestamp": "2026-11-26T06:56:27.764731+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "a89785aa-9af0-4f8b-a043-2e9a3ee33758",
+        "timestamp": "2026-11-26T06:56:27.765062+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "9ea7851f-4973-403b-b5f3-31224470d67a",
+        "timestamp": "2026-11-26T06:56:27.765375+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "777bf7b2-c53f-4959-991b-df07936088f7",
+        "timestamp": "2026-11-26T06:56:27.765795+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "a370be69-1bd1-4694-b5e6-911fec35dc9b",
+        "timestamp": "2026-11-26T06:56:27.766290+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "1e95c174-ffc0-44b4-a178-e6e8148fe551",
+        "timestamp": "2026-11-26T06:56:27.766747+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "4c1ffee0-979a-4ff2-b473-65b224f2bcb0",
+        "timestamp": "2026-11-26T06:56:27.769154+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 32,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "Threat trajectory score: 30/100.",
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "c34e0658-a4c0-410d-b4db-389cbf8ceb8d",
+        "timestamp": "2026-11-26T06:56:27.772254+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 36,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing.",
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "7846fad5-d1bd-46d8-95f5-46ff89e2db81",
+        "timestamp": "2026-11-26T06:56:27.773573+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 32,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "Threat trajectory score: 30/100.",
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "93f2e54e-fa73-497c-b979-ec081df3282c",
+        "timestamp": "2026-11-26T06:56:27.774776+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "DECREASING",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "5d856605-1520-4078-a878-d22964bcf93c",
+        "timestamp": "2026-11-26T06:56:27.775628+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "86593619-1479-488e-96ac-7f14416a1c20",
+        "timestamp": "2026-11-26T06:56:27.777838+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "bc90e9c4-5f0d-4689-91b6-3917199e9e57",
+        "timestamp": "2026-11-26T06:56:27.779136+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "dc174e68-1e1f-4829-947d-16723d37ec94",
+        "timestamp": "2026-11-26T06:56:27.780285+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "0b8ab47f-015d-4457-858b-8ed495d8527c",
+        "timestamp": "2026-11-26T06:56:27.781033+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "e65f270c-1eca-4e65-bf5a-70feff61675e",
+        "timestamp": "2026-11-26T06:56:27.783628+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "857503af-ce67-459b-86a8-140e0992ec74",
+        "timestamp": "2026-11-26T06:56:29.792706+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "541ded55-3822-490f-91b0-51147185d1b3",
+        "timestamp": "2026-11-26T06:56:29.921609+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "1c79b9fe-ff38-49fe-b8a5-db4bcbec12b5",
+        "timestamp": "2026-11-26T06:56:30.050263+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "8c085d45-4e84-4adf-b968-d8bd530d886c",
+        "timestamp": "2026-11-26T06:56:30.234306+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "3a82067c-3ccb-48b6-9532-e3fd2509b76d",
+        "timestamp": "2026-11-26T06:56:30.405596+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "ec9cc1e3-05a0-471e-bd2a-f50190b91c31",
+        "timestamp": "2026-11-26T06:56:30.591377+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "926ccad7-0048-4e55-b6dc-7a10277700cc",
+        "timestamp": "2026-11-26T06:56:33.860681+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "3cf61ddb-032e-40fb-bd6e-c369ef1b4f5c",
+        "timestamp": "2026-11-26T06:56:33.868411+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "ccb484a0-b29c-40f7-92a8-6e6bff65c3d5",
+        "timestamp": "2026-11-26T06:56:33.883259+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "71c3f329-0dbf-47a5-95ad-3868f874d904",
+        "timestamp": "2026-11-26T06:56:33.898371+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "f9c86206-7b4f-42a6-84a9-19b7bf99d67b",
+        "timestamp": "2026-11-26T06:56:33.908081+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "50bb739d-8f8b-4340-b262-c716a0559d89",
+        "timestamp": "2026-11-26T06:56:33.918393+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "0b792440-6597-46eb-8563-943f0024048a",
+        "timestamp": "2026-11-26T06:56:33.929743+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "3730878d-26e2-412a-9415-390f409ac8a1",
+        "timestamp": "2026-11-26T06:56:33.933987+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "5e876b62-a690-47c8-9cab-a682683c44b2",
+        "timestamp": "2026-11-26T06:56:33.934648+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "72a172c8-c9b2-4480-ab05-feb60a4080ca",
+        "timestamp": "2026-11-26T06:56:33.935135+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "faf4e15f-ab8a-4b91-94c5-57b91d7884f4",
+        "timestamp": "2026-11-26T06:56:34.662405+00:00",
+        "event_type": "WIFI_CONNECTED",
+        "threat_risk": 9,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "69bec931-b8ee-4909-9390-196b903d3989",
+        "timestamp": "2026-11-26T06:56:36.824708+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "acaabfe0-3368-4f87-a2ca-54adec34b2d6",
+        "timestamp": "2026-11-26T06:56:37.073147+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "8090a230-8b9d-427b-a21d-a5d1121185cc",
+        "timestamp": "2026-11-26T06:56:37.208623+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "2fbae60a-8a9d-4cfc-b416-73e3b30afe24",
+        "timestamp": "2026-11-26T06:56:37.405545+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "6a6abcc4-007a-498b-9d5b-f3fe1380be76",
+        "timestamp": "2026-11-26T06:56:37.554781+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "b4e3d896-ea05-43b7-a268-90d0f9d7ed13",
+        "timestamp": "2026-11-26T06:56:37.741263+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "a0fb7d5c-85e8-4cd7-b34d-032ecb6d2dec",
+        "timestamp": "2026-11-26T06:56:37.845493+00:00",
+        "event_type": "FILE_MODIFIED",
+        "threat_risk": 15,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "File activity observed"
+        ]
+    },
+    {
+        "event_id": "f744e09b-305c-4e99-87bb-32fdf862d7b8",
+        "timestamp": "2026-11-26T06:56:37.892568+00:00",
+        "event_type": "FILE_MODIFIED",
+        "threat_risk": 15,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "File activity observed"
+        ]
+    },
+    {
+        "event_id": "bc1f76f7-cba3-4e04-8bd9-6ab8a72c64ad",
+        "timestamp": "2026-11-26T06:56:37.906272+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "68bc5e09-eb0d-45af-8073-fe5b52efad65",
+        "timestamp": "2026-11-26T06:56:37.962347+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "3a2fd6ba-097d-441f-8df1-b51be5e27847",
+        "timestamp": "2026-11-26T06:56:38.072440+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "e17cb5aa-5c78-44e8-9ffe-9a9511f32872",
+        "timestamp": "2026-11-26T06:56:38.271354+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "c00dc84d-0f31-4b1a-9cfc-7f09d344d43d",
+        "timestamp": "2026-11-26T06:56:38.468554+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "86217896-0010-41bc-916c-7fe97f562e07",
+        "timestamp": "2026-11-26T06:56:38.671554+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "9a8a11d1-4557-4fa1-8a26-d2f58eeb3fda",
+        "timestamp": "2026-11-26T06:56:38.973777+00:00",
+        "event_type": "FILE_MODIFIED",
+        "threat_risk": 15,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "File activity observed"
+        ]
+    },
+    {
+        "event_id": "1f8c1fab-a4b2-47fc-b3c7-33fbb64b8065",
+        "timestamp": "2026-11-26T06:56:39.085849+00:00",
+        "event_type": "FILE_MODIFIED",
+        "threat_risk": 15,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "File activity observed"
+        ]
+    },
+    {
+        "event_id": "531ac704-7ee2-4b53-8964-4db202b0e00f",
+        "timestamp": "2026-11-26T06:56:39.135496+00:00",
+        "event_type": "FILE_MODIFIED",
+        "threat_risk": 15,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "File activity observed"
+        ]
+    },
+    {
+        "event_id": "7d83a4d3-7454-4049-a69c-2e7508f7d0e7",
+        "timestamp": "2026-11-26T06:56:40.882155+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "da113710-4fb9-4fd9-9af1-ab1c37c8352a",
+        "timestamp": "2026-11-26T06:56:41.088876+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "fb448421-abe2-4235-96d3-931661bc6766",
+        "timestamp": "2026-11-26T06:56:41.335211+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "3216d73f-798e-4140-bc24-c8aef4911c6c",
+        "timestamp": "2026-11-26T06:56:43.608059+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "2fb7976a-ba04-454f-a963-59ff222166c2",
+        "timestamp": "2026-11-26T06:56:43.811349+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "6735736b-c7f7-4d15-a897-a11fb4863411",
+        "timestamp": "2026-11-26T06:56:44.891111+00:00",
+        "event_type": "WIFI_DISCONNECTED",
+        "threat_risk": 8,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "9cb5005d-7c49-4670-a24a-90fd24496d91",
+        "timestamp": "2026-11-26T06:56:45.974561+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "aa4dc6e2-b34c-4f3d-9c37-4970f3543ee7",
+        "timestamp": "2026-11-26T06:56:46.024492+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 45,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 47,
+        "trend": "STABLE",
+        "evidence": [
+            "Behavioral deviation score: 35/100.",
+            "Threat trajectory score: 50/100.",
+            "Previously unseen process"
+        ]
+    },
+    {
+        "event_id": "895a993b-7e13-4f69-b062-cc5c9f65a664",
+        "timestamp": "2026-11-26T06:56:48.119544+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 32,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "Threat trajectory score: 30/100.",
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "e2e36037-92db-4c29-a653-51a279f2c0c9",
+        "timestamp": "2026-11-26T06:56:48.135360+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "b801cf00-e9e2-45ae-9c23-ecdbacb4c9d9",
+        "timestamp": "2026-11-26T06:56:48.236384+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "f8cdbb5a-70b2-4bce-aaa3-b7522b0d4370",
+        "timestamp": "2026-11-26T06:56:48.395183+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "b82994d5-afd0-4d1f-80d0-9a1512df9555",
+        "timestamp": "2026-11-26T06:56:50.618809+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "f527fcb0-a817-4d69-b7f4-9ba54395ba50",
+        "timestamp": "2026-11-26T06:56:52.165562+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 65,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "7dc29310-0c20-4b8d-aedc-74614fdd11fb",
+        "timestamp": "2026-11-26T06:56:52.166469+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 20,
+        "risk_level": "LOW",
+        "detection_confidence": 65,
+        "trend": "DECREASING",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "a50bfb2b-9511-4519-8ded-4c2e20d0798c",
+        "timestamp": "2026-11-26T06:56:52.827648+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "4ef565f5-9694-4629-9989-263501da307d",
+        "timestamp": "2026-11-26T06:56:53.048789+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 65,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "ec9a94c3-f791-4a95-a759-4d8585c4db62",
+        "timestamp": "2026-11-26T06:56:55.186268+00:00",
+        "event_type": "WIFI_CONNECTED",
+        "threat_risk": 9,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "91c4ba6f-bff2-4eab-9f82-39f9a3df4a00",
+        "timestamp": "2026-11-26T06:56:55.280779+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 65,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "dc51827c-c600-43f7-b104-9e39c8bce93a",
+        "timestamp": "2026-11-26T06:56:56.193615+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 65,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "0b965fbf-480c-4b7a-b4ab-b872441555e4",
+        "timestamp": "2026-11-26T06:56:58.220041+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 36,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 75,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing.",
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "0629897a-ee31-48de-8648-456bb8085a28",
+        "timestamp": "2026-11-26T06:56:58.238499+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 31,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 75,
+        "trend": "STABLE",
+        "evidence": [
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "7633fe51-2c78-4237-9dc7-70108c8ad9fe",
+        "timestamp": "2026-11-26T06:56:58.251060+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 75,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "5600527c-b400-4735-8b63-9f40e772b877",
+        "timestamp": "2026-11-26T06:56:58.261228+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 75,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "556c6ea9-06d3-4550-8261-c128c1a4166c",
+        "timestamp": "2026-11-26T06:57:00.271857+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 75,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "a6548acc-ab29-408a-a926-d1ce7e0b5961",
+        "timestamp": "2026-11-26T06:57:00.272906+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 75,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "44eb1d8c-2ed5-45e7-9eb1-0d7271911922",
+        "timestamp": "2026-11-26T06:57:01.541286+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "9f7c765a-244b-4d3a-874b-3ee35b775be4",
+        "timestamp": "2026-11-26T06:57:05.448616+00:00",
+        "event_type": "WIFI_DISCONNECTED",
+        "threat_risk": 8,
+        "risk_level": "LOW",
+        "detection_confidence": 65,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "88154f88-fa17-42b6-8731-d14777e4297a",
+        "timestamp": "2026-11-26T06:57:07.801024+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "836e01ae-84d5-46ef-95d4-f25df6c30cd8",
+        "timestamp": "2026-11-26T06:57:07.928284+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "3059f98b-b542-436d-afc5-febe204602e9",
+        "timestamp": "2026-11-26T06:57:08.311393+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 75,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "5044c678-d932-4081-a812-8523b830ac11",
+        "timestamp": "2026-11-26T06:57:08.320610+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 31,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 75,
+        "trend": "STABLE",
+        "evidence": [
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "fb2fac9f-f018-4158-a3ed-dc25503e5587",
+        "timestamp": "2026-11-26T06:57:10.334219+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 75,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "d6481f85-e1d1-4a06-8dea-26409d2fdd1b",
+        "timestamp": "2026-11-26T06:57:15.882227+00:00",
+        "event_type": "WIFI_CONNECTED",
+        "threat_risk": 9,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "3b9a5786-562e-409d-89d7-eb2eaa168840",
+        "timestamp": "2026-11-26T06:57:16.113857+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "3aabde34-a2c0-44a3-a775-2131ce3d7e30",
+        "timestamp": "2026-11-26T06:57:18.384191+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 37,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 88,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing.",
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "0b0ccf91-6f55-4ef3-b154-2f75bc75d152",
+        "timestamp": "2026-11-26T06:57:18.395845+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 88,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "ae8dae93-fb48-4840-bd75-f4bb78f994ed",
+        "timestamp": "2026-11-26T06:57:20.417067+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 88,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "34dc70b3-3d92-460e-a783-028cdf069e6b",
+        "timestamp": "2026-11-26T06:57:22.350388+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 15,
+        "risk_level": "LOW",
+        "detection_confidence": 65,
+        "trend": "DECREASING",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "34fcd8d2-6b0e-4b86-8673-85ea1c240294",
+        "timestamp": "2026-11-26T06:57:22.494099+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "bc67f8d5-68c9-4c7d-9f43-c5cacfd0a194",
+        "timestamp": "2026-11-26T06:57:22.638938+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "045424bb-c0ec-4c42-9253-dcf223a1cf02",
+        "timestamp": "2026-11-26T06:57:24.788663+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "7e091b00-b162-4d12-a762-9b5a7695a51f",
+        "timestamp": "2026-11-26T06:57:26.109428+00:00",
+        "event_type": "WIFI_CHANGED",
+        "threat_risk": 9,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "86e40c30-331d-4949-9995-a0eb543d402d",
+        "timestamp": "2026-11-26T06:57:27.033461+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "39d65cf6-952f-4e5b-ab35-4203b56435c4",
+        "timestamp": "2026-11-26T06:57:27.188378+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "ca04baff-136c-4664-9cdf-b4103dbb1bbd",
+        "timestamp": "2026-11-26T06:57:27.449592+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "6b7bde09-34e8-4a0b-819a-f839a69a4397",
+        "timestamp": "2026-11-26T06:57:28.491090+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 88,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "9363de4b-7659-430c-99d8-9ff6f2e4dadb",
+        "timestamp": "2026-11-26T06:57:28.493474+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 88,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "597ae434-82ac-4f41-b378-0ca1171b165a",
+        "timestamp": "2026-11-26T06:57:29.599703+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "d6f9562a-0131-440f-b0af-2e7b68fc095f",
+        "timestamp": "2026-11-26T06:57:31.753120+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "e1bbe6ed-0139-444e-9a8f-5a5a12b6b17e",
+        "timestamp": "2026-11-26T06:57:31.886721+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "787bc35e-d882-4775-b4f8-07b673024f93",
+        "timestamp": "2026-11-26T06:57:32.031744+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "d55cc5c1-7813-4934-95ff-dec59f0191ec",
+        "timestamp": "2026-11-26T06:57:32.197575+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "33e231c6-aa0f-4ef2-9efc-039e4f96f66f",
+        "timestamp": "2026-11-26T06:57:32.337220+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "62fb8271-4522-491d-8a93-20f55a9ffff2",
+        "timestamp": "2026-11-26T06:57:32.465033+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "ca56e7d8-aec1-4929-bdb4-b76d1de4331e",
+        "timestamp": "2026-11-26T06:57:32.591740+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "f857dc91-8e1d-4f81-b6ef-1d389465c3ef",
+        "timestamp": "2026-11-26T06:57:32.724715+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 15,
+        "risk_level": "LOW",
+        "detection_confidence": 75,
+        "trend": "DECREASING",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "dcf7be0c-c280-40a7-9975-9dd3c7f50ac6",
+        "timestamp": "2026-11-26T06:57:32.868589+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "5d0c3fce-7cb7-4039-a36d-20c94581b3c8",
+        "timestamp": "2026-11-26T06:57:32.992823+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "c1fe33c9-629a-4275-ba70-5d88adb36ecf",
+        "timestamp": "2026-11-26T06:57:33.108478+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "4263763e-71ed-4b85-a845-fb12b60c895a",
+        "timestamp": "2026-11-26T06:57:35.361594+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "48909628-a899-470d-a02b-fa4d8d8500d8",
+        "timestamp": "2026-11-26T06:57:35.524888+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "6db96b67-1017-4987-8b51-3c907b20ddd9",
+        "timestamp": "2026-11-26T06:57:36.383260+00:00",
+        "event_type": "WIFI_CHANGED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 65,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "14dc5796-755b-4a04-9abb-9c0b95a7a60e",
+        "timestamp": "2026-11-26T06:57:36.562818+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 32,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "Threat trajectory score: 30/100.",
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "397727c1-f5a3-45da-9549-22cb60dab93d",
+        "timestamp": "2026-11-26T06:57:36.574703+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 20,
+        "risk_level": "LOW",
+        "detection_confidence": 65,
+        "trend": "DECREASING",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "8902076f-28e3-474d-a619-88005783ae49",
+        "timestamp": "2026-11-26T06:57:37.694635+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "7141e9f3-e390-4f36-99a1-c62ce9a71954",
+        "timestamp": "2026-11-26T06:57:38.608236+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 88,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "6104fba7-08b9-4d78-befa-19b0dbf5742f",
+        "timestamp": "2026-11-26T06:57:43.947972+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "b1a8c2b3-9bd0-4077-87e0-e585c937b652",
+        "timestamp": "2026-11-26T06:57:46.659891+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 88,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "aa871099-2686-4ac1-87f8-7ce9ec4c4c5c",
+        "timestamp": "2026-11-26T06:57:46.667857+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 37,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 88,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory score: 30/100.",
+            "Threat trajectory is increasing.",
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "27b57396-4790-4b91-9739-02758406884b",
+        "timestamp": "2026-11-26T06:57:48.095503+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "86c13a0e-a76c-48db-ac30-5bdd2301ae00",
+        "timestamp": "2026-11-26T06:57:48.477588+00:00",
+        "event_type": "WIFI_DISCONNECTED",
+        "threat_risk": 13,
+        "risk_level": "LOW",
+        "detection_confidence": 75,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "a44d7f50-3826-4291-b26b-8464f2a155e6",
+        "timestamp": "2026-11-26T06:57:50.709827+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "4cbd3ac7-d98b-4739-bd3c-f443b4440562",
+        "timestamp": "2026-11-26T06:57:52.277223+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "c51c803e-0fa5-48ab-9885-cebfa57e2473",
+        "timestamp": "2026-11-26T06:57:56.755563+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 88,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "d17d9f26-b4af-4bd6-9841-9b08b42126d0",
+        "timestamp": "2026-11-26T06:57:56.767461+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 37,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 88,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory score: 30/100.",
+            "Threat trajectory is increasing.",
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "f63d6ded-bc76-4a1c-bde1-bb1baa1de9d4",
+        "timestamp": "2026-11-26T06:57:56.769917+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 88,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "cdd699cd-c8e1-4d56-93d8-1f57823e196e",
+        "timestamp": "2026-11-26T06:57:56.781692+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 21,
+        "risk_level": "LOW",
+        "detection_confidence": 88,
+        "trend": "DECREASING",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "f5a1c7e5-66ac-4532-8c28-32694a839f3b",
+        "timestamp": "2026-11-26T06:57:58.488391+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "e3dbdd7a-f4e6-4110-ab50-a527eded96ec",
+        "timestamp": "2026-11-26T06:58:02.808038+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "bcdcba4c-9eef-49af-8825-4a3de241b1eb",
+        "timestamp": "2026-11-26T06:58:02.808824+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 20,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "DECREASING",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "2989e6a3-c434-4292-b464-b433bb624727",
+        "timestamp": "2026-11-26T06:58:02.811127+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 20,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "DECREASING",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "3b0ff70f-5fc1-4bb1-a5f9-8e3d35d1619d",
+        "timestamp": "2026-11-26T06:58:02.813783+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "ec5825bf-b2e2-4d0d-9992-85f1e9593bd6",
+        "timestamp": "2026-11-26T06:58:04.743232+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "77019683-9855-4dd0-bd61-85f7db6b404f",
+        "timestamp": "2026-11-26T06:58:04.840490+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "011e18a7-53bb-431b-9696-01012cd8ce95",
+        "timestamp": "2026-11-26T06:58:04.865034+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "64c97082-367c-4816-8aa9-346f2e0dfa11",
+        "timestamp": "2026-11-26T06:58:06.888313+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "d84a7ee6-5b10-4696-b630-e8f5e5b27330",
+        "timestamp": "2026-11-26T06:58:06.897850+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 35,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing.",
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "8fa5b7c1-0342-4e7e-9738-86e2f4434bc5",
+        "timestamp": "2026-11-26T06:58:07.015441+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "10f1a453-4316-437e-845a-50263fba0cfa",
+        "timestamp": "2026-11-26T06:58:07.228920+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "e36fef8e-f5cc-4e10-ae36-8abddabf58c1",
+        "timestamp": "2026-11-26T06:58:08.911901+00:00",
+        "event_type": "WIFI_CONNECTED",
+        "threat_risk": 12,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "9ef258e7-2cf3-490e-be8c-48f30a42ec0c",
+        "timestamp": "2026-11-26T06:58:08.916084+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "7ee42c97-9bd1-46c4-a272-f31283b92b96",
+        "timestamp": "2026-11-26T06:58:13.427147+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "35fe4317-729c-4556-8ba3-76cb8d0310b9",
+        "timestamp": "2026-11-26T06:58:16.966356+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "d4257df5-d647-46a6-ae49-15480172d64e",
+        "timestamp": "2026-11-26T06:58:16.979725+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 36,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing.",
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "eefca543-458d-4073-ae90-bc0de3f39b1f",
+        "timestamp": "2026-11-26T06:58:19.614412+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "554b924d-3aa6-427d-ab72-94e3f3c651ce",
+        "timestamp": "2026-11-26T06:58:19.749869+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "fff09603-e3ff-4a68-b829-d3c953e3281f",
+        "timestamp": "2026-11-26T06:58:19.833040+00:00",
+        "event_type": "WIFI_DISCONNECTED",
+        "threat_risk": 13,
+        "risk_level": "LOW",
+        "detection_confidence": 75,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "c727835c-5143-46ef-ad6d-4205aa270a02",
+        "timestamp": "2026-11-26T06:58:21.009831+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "a867133f-6bba-4982-8e58-2bd2b9809b60",
+        "timestamp": "2026-11-26T06:58:27.050113+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "46db28e9-140c-4582-abf6-d88828208626",
+        "timestamp": "2026-11-26T06:58:27.051000+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 36,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing.",
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "df02126d-ec87-4d5b-9cf0-4d8c432233f1",
+        "timestamp": "2026-11-26T06:58:27.051642+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 37,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing.",
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "fcffda51-7b9d-4b92-b301-66441f1ecb64",
+        "timestamp": "2026-11-26T06:58:27.052550+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "ca2dcbe4-850a-4a0a-a691-7f9d84162d5d",
+        "timestamp": "2026-11-26T06:58:27.959655+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "c91586f5-5dca-45e0-8d15-7b95620d94f2",
+        "timestamp": "2026-11-26T06:58:30.128952+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "aafaa5bb-cb84-40ef-b1e3-fb0e1a8e31a9",
+        "timestamp": "2026-11-26T06:58:33.081852+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "5162fc11-a8bc-4634-9624-a199392c0a9f",
+        "timestamp": "2026-11-26T06:58:33.084844+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "cf528020-ecc3-492e-8351-12abd35587ce",
+        "timestamp": "2026-11-26T06:58:34.305141+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "c041be6d-1488-4a04-b5b5-e003be25132d",
+        "timestamp": "2026-11-26T06:58:37.135233+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "ed53e9df-a8d6-40e1-8d15-9814a09532af",
+        "timestamp": "2026-11-26T06:58:37.147483+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 37,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory score: 30/100.",
+            "Threat trajectory is increasing.",
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "2eca24fe-0663-4243-883b-2925015649cd",
+        "timestamp": "2026-11-26T06:58:40.495587+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "bfe214c2-2b13-4ac1-8cd6-9591315a70d2",
+        "timestamp": "2026-11-26T06:58:43.177581+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "a90196a6-04f0-41b0-ae05-842607a12d6e",
+        "timestamp": "2026-11-26T06:58:43.181929+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 21,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "DECREASING",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "f837f52a-65d8-464a-b30b-9da213c3bb6b",
+        "timestamp": "2026-11-26T06:58:46.752965+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "7991931e-a9b7-4220-861b-ebe97e92db3e",
+        "timestamp": "2026-11-26T06:58:47.196942+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 36,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing.",
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "55d734f0-e516-4175-9c9b-5d0318a58048",
+        "timestamp": "2026-11-26T06:58:47.211028+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "6df36b10-ff64-4ab3-bb73-4496014acdd3",
+        "timestamp": "2026-11-26T06:58:47.212426+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "3b7e71b8-1347-45d0-b526-2ff2f48c3140",
+        "timestamp": "2026-11-26T06:58:48.897484+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "eebf0d4f-5ef3-4d7f-9b1c-d94406c3dcce",
+        "timestamp": "2026-11-26T06:58:53.263606+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "e798eda7-03cd-499c-a021-d1e3e4b5504b",
+        "timestamp": "2026-11-26T06:58:55.073733+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "22374e4c-d324-4f9f-bf75-440f39ed9e2f",
+        "timestamp": "2026-11-26T06:58:57.288694+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "afa7b5dc-9078-444e-94ca-456900ef73cc",
+        "timestamp": "2026-11-26T06:58:57.289466+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 32,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "Threat trajectory score: 30/100.",
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "18dd491a-ac33-4259-946e-ee51b639b84b",
+        "timestamp": "2026-11-26T06:58:57.290437+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 65,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "2ddacde3-6878-4080-a6d6-43d693ec8c70",
+        "timestamp": "2026-11-26T06:58:57.291032+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 32,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 65,
+        "trend": "STABLE",
+        "evidence": [
+            "Threat trajectory score: 30/100.",
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "05abfd39-1d63-49f6-b55e-22d84737bcae",
+        "timestamp": "2026-11-26T06:59:01.269507+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "8057d72a-f3ed-49e7-aa6c-7a7721d84132",
+        "timestamp": "2026-11-26T06:59:03.310152+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 75,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "39218a7d-9528-4d8e-b7f5-a26a93a3035d",
+        "timestamp": "2026-11-26T06:59:03.313478+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 75,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "bff8c800-26cd-43ff-ac8b-c4acc442765b",
+        "timestamp": "2026-11-26T06:59:03.315094+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 21,
+        "risk_level": "LOW",
+        "detection_confidence": 75,
+        "trend": "DECREASING",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "b64d3edb-1003-4299-bc14-a0f8b7a44334",
+        "timestamp": "2026-11-26T06:59:03.316234+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 20,
+        "risk_level": "LOW",
+        "detection_confidence": 75,
+        "trend": "DECREASING",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "4e5712c6-6820-436d-b486-a46b9cdd5629",
+        "timestamp": "2026-11-26T06:59:05.322213+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 65,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "9817fdaa-c1c7-4fa1-8ee9-27c64787cab9",
+        "timestamp": "2026-11-26T06:59:05.334913+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 75,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "9ec0d805-a38a-4d4b-8c29-63658539ca43",
+        "timestamp": "2026-11-26T06:59:07.351188+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 35,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 75,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing.",
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "0a9ed797-bd38-419c-979a-b866ac759dea",
+        "timestamp": "2026-11-26T06:59:07.361371+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 75,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "4d999afe-4ab2-4399-8803-b56aff57a9dc",
+        "timestamp": "2026-11-26T06:59:09.454604+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "00db57ed-74d1-4846-88a5-75d5d53078d2",
+        "timestamp": "2026-11-26T06:59:11.065364+00:00",
+        "event_type": "WIFI_CONNECTED",
+        "threat_risk": 9,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "8f0d2d7a-5658-47ab-b235-98ab038d79f9",
+        "timestamp": "2026-11-26T06:59:11.719269+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "5cd33ab9-690d-4f73-a3fe-04e97d1fe347",
+        "timestamp": "2026-11-26T06:59:11.976641+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "ab13d7c3-e0c3-4374-9b74-f387e50a4281",
+        "timestamp": "2026-11-26T06:59:13.406524+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 75,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "6a5530f1-aee2-4162-bb0c-ebd2dd2d8472",
+        "timestamp": "2026-11-26T06:59:14.135152+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "514cebe7-2166-49a2-af4c-03885aae7e9e",
+        "timestamp": "2026-11-26T06:59:16.206883+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "cad5917e-aa45-46e7-be90-0197d230747d",
+        "timestamp": "2026-11-26T06:59:16.352859+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "58428905-9408-4909-8b24-857c9b0ef846",
+        "timestamp": "2026-11-26T06:59:17.437678+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 88,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "e4676596-fe1f-4136-814a-eacc7cfde7e9",
+        "timestamp": "2026-11-26T06:59:17.450335+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 31,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 88,
+        "trend": "STABLE",
+        "evidence": [
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "df3d2d0c-47d4-47e9-96ab-6b70b72b0adc",
+        "timestamp": "2026-11-26T06:59:18.504860+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "dbba8860-c772-4fa9-8ed3-217df37b0a90",
+        "timestamp": "2026-11-26T06:59:20.692257+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "c9b0145b-2cd9-4562-a43e-e218414de01d",
+        "timestamp": "2026-11-26T06:59:20.881258+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "46b09f41-9d0d-4cee-a7cd-2e7db3c27bc4",
+        "timestamp": "2026-11-26T06:59:21.140340+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "c90440a6-9b51-44fb-9056-66b4d9828219",
+        "timestamp": "2026-11-26T06:59:21.304094+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "cece519d-4df5-4cf1-8b36-0f7c20641df7",
+        "timestamp": "2026-11-26T06:59:21.478203+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "6fa8b3c7-44cc-4f79-9c96-8ab7de199c4e",
+        "timestamp": "2026-11-26T06:59:21.480292+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 23,
+        "risk_level": "LOW",
+        "detection_confidence": 65,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "3087c985-d915-405d-ac21-206ae2cb2d31",
+        "timestamp": "2026-11-26T06:59:21.481189+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 75,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "113fa280-81e4-41af-89f6-103e1594cc17",
+        "timestamp": "2026-11-26T06:59:21.481880+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 88,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "2d4e2ebd-6b1a-44fd-9464-a6d9389725bf",
+        "timestamp": "2026-11-26T06:59:21.483241+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "547d0491-352b-4bad-81dd-aea858ae3e0d",
+        "timestamp": "2026-11-26T06:59:21.484569+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "f089b463-2200-4c0f-ab60-54e7658ccb9b",
+        "timestamp": "2026-11-26T06:59:21.500928+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "d81ad3ec-3a4a-4bbc-b119-c7aba54e311c",
+        "timestamp": "2026-11-26T06:59:21.549088+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "037005d7-3024-4e2c-807d-2bc8a857e4b2",
+        "timestamp": "2026-11-26T06:59:23.553918+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "3c4ed730-1620-4b53-a17f-b4aa12c5c777",
+        "timestamp": "2026-11-26T06:59:23.555995+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 88,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "bb7f4c02-8b4a-4e96-9834-358169e56906",
+        "timestamp": "2026-11-26T06:59:23.556761+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 88,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "7996afce-fc4a-4649-b102-fd17c2f60a48",
+        "timestamp": "2026-11-26T06:59:23.557565+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "3529c7e0-e51d-4656-a6a0-7ba3c900358a",
+        "timestamp": "2026-11-26T06:59:23.558665+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 65,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "8deb251e-d4e9-4f43-a558-a1cc68e183c2",
+        "timestamp": "2026-11-26T06:59:23.564812+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 88,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "ade89baf-d8a6-4897-8a3d-f85d22ba32cd",
+        "timestamp": "2026-11-26T06:59:23.609003+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 75,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "6f6f1764-eccb-47d7-8c0b-c13412173e1b",
+        "timestamp": "2026-11-26T06:59:23.620486+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "dd3a0e38-15aa-4ddc-a654-f0ca9206b179",
+        "timestamp": "2026-11-26T06:59:23.701229+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "ac5066e1-fb7b-488c-8690-c44c566f3733",
+        "timestamp": "2026-11-26T06:59:23.844754+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "bf777ae1-8a38-473d-8aae-4f59089bf39d",
+        "timestamp": "2026-11-26T06:59:25.648330+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "1090259d-e75a-4e64-8a8d-236328ae20fd",
+        "timestamp": "2026-11-26T06:59:25.658483+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "41fe7699-df97-46e5-9df3-952919c3f3cc",
+        "timestamp": "2026-11-26T06:59:25.674537+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 65,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "f7892185-4b51-4387-b39a-250f3523e716",
+        "timestamp": "2026-11-26T06:59:25.691737+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 75,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "73f252ae-abe1-4b0b-a0a0-95bdae8b564e",
+        "timestamp": "2026-11-26T06:59:25.708525+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "80f45930-bdbb-4d60-920a-2899a8133903",
+        "timestamp": "2026-11-26T06:59:25.717128+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 65,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "18ab8664-068b-4387-9cf7-b319aa2dca83",
+        "timestamp": "2026-11-26T06:59:25.733646+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 75,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "b7c6aca5-86d8-482c-b4dd-e468604aabc2",
+        "timestamp": "2026-11-26T06:59:27.753472+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 75,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "0a00764d-bb6b-4ed9-810f-1ca21f45e3e5",
+        "timestamp": "2026-11-26T06:59:27.765548+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "f1f26023-8a48-4d0f-a5f4-5cd09daf8844",
+        "timestamp": "2026-11-26T06:59:27.789477+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "9c3ab9ab-7917-4eee-a6e3-b08250c36df7",
+        "timestamp": "2026-11-26T06:59:27.802504+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "7fc89689-e184-46a2-b0d4-de913d2540aa",
+        "timestamp": "2026-11-26T06:59:27.821746+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 65,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "5d6469dd-e956-4959-9654-2f72ed5c091f",
+        "timestamp": "2026-11-26T06:59:27.837347+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 88,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "194d5159-17a7-416f-a21e-d5777905e48e",
+        "timestamp": "2026-11-26T06:59:27.847795+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 65,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "018287ec-4a1b-4cf8-8562-5993e77d786b",
+        "timestamp": "2026-11-26T06:59:27.857231+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 75,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "8f10d623-d26a-4c08-af20-9bb488c3a8fb",
+        "timestamp": "2026-11-26T06:59:27.864063+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 75,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "8b0e50ba-f099-4200-b8c5-e7bb8efbdef9",
+        "timestamp": "2026-11-26T06:59:27.879104+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 65,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "5cc4db41-a8db-491a-b547-79843b998cb4",
+        "timestamp": "2026-11-26T06:59:27.942986+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "dacda129-6391-4de8-9874-2f5c1690c621",
+        "timestamp": "2026-11-26T06:59:27.969418+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 88,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "1b426c5d-341c-4025-9c78-f569fcbfd35b",
+        "timestamp": "2026-11-26T06:59:27.984782+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 75,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "eecb4966-932f-4300-bc7c-b1f0d2c5d651",
+        "timestamp": "2026-11-26T06:59:27.995989+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 75,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "88ccd28d-99c6-4a38-857b-38034cb5f0f9",
+        "timestamp": "2026-11-26T06:59:28.012036+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 88,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "017a085b-27da-4dd9-8d6d-04bc16b1d9e2",
+        "timestamp": "2026-11-26T06:59:28.028639+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 88,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "9a1e7b40-df2f-4b8b-bf02-b45388c95808",
+        "timestamp": "2026-11-26T06:59:28.041991+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 75,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "5c77374a-b179-4b32-a902-62d24418de15",
+        "timestamp": "2026-11-26T06:59:28.045211+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 65,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "d530bd5c-38a6-4cc8-b930-1da0a03a3ea2",
+        "timestamp": "2026-11-26T06:59:28.055033+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 88,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "24d1af2a-f81c-46eb-aed7-0cd287c8b2e6",
+        "timestamp": "2026-11-26T06:59:28.065335+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "1e49eec6-1b46-4e4b-b04b-e80d44ef6175",
+        "timestamp": "2026-11-26T06:59:28.109056+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "eda8bb7f-7d61-4bfb-a192-6099caa95323",
+        "timestamp": "2026-11-26T06:59:28.113513+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "5ff9e02b-bac6-4e49-9baa-8218ee8a26bd",
+        "timestamp": "2026-11-26T06:59:28.171334+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "1ff4d04d-c97c-463f-ab3e-d9e5a163dba3",
+        "timestamp": "2026-11-26T06:59:28.187679+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 75,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "83ec1529-dead-412c-a670-097f9fdced59",
+        "timestamp": "2026-11-26T06:59:28.204337+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 88,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "b55f69cd-0660-4df9-9b8e-e9093ca6d371",
+        "timestamp": "2026-11-26T06:59:28.212268+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 88,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "4c2678f8-0f20-427a-a1f2-12f375eb0513",
+        "timestamp": "2026-11-26T06:59:28.228312+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 75,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "ffff40d0-e920-4eef-a699-8086b85bd765",
+        "timestamp": "2026-11-26T06:59:28.241504+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "ed7d55c2-f32a-4072-9a4a-9be776dfab83",
+        "timestamp": "2026-11-26T06:59:30.316276+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "b6319a13-4d2b-4b45-8949-d39567856e05",
+        "timestamp": "2026-11-26T06:59:31.675364+00:00",
+        "event_type": "WIFI_CHANGED",
+        "threat_risk": 9,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "34891852-85db-42ee-8198-ea19a881cc22",
+        "timestamp": "2026-11-26T06:59:32.305317+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 88,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "310f223a-0428-4b71-9d20-731fcccac166",
+        "timestamp": "2026-11-26T06:59:32.310913+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 65,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "6a0dc400-bc0d-407a-bacc-1892568d1e99",
+        "timestamp": "2026-11-26T06:59:32.330584+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 88,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "2f714133-b75e-4cbb-92ee-4743f5c95aca",
+        "timestamp": "2026-11-26T06:59:32.546235+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "a5059545-075c-46a2-842c-4ec8ffa3daf1",
+        "timestamp": "2026-11-26T06:59:32.770457+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "e2575c20-a0d7-463e-8c69-bcd863a49da7",
+        "timestamp": "2026-11-26T06:59:34.408125+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 88,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "78b810db-85bc-400a-8f76-85d6e69e4d85",
+        "timestamp": "2026-11-26T06:59:36.933840+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "34de30bf-5a2c-4543-83f2-9e6671f6791b",
+        "timestamp": "2026-11-26T06:59:38.434062+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 36,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 88,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing.",
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "69df736a-03f3-49a6-9f8f-6646370692b9",
+        "timestamp": "2026-11-26T06:59:38.434830+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "4dfa752b-f6d3-47ef-8f11-52d3201adb01",
+        "timestamp": "2026-11-26T06:59:40.443080+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 88,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "531ec569-8522-4c96-bea9-d0533e9c9300",
+        "timestamp": "2026-11-26T06:59:40.455906+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "daa3b2e1-ee0d-4cfe-84a1-efefc460e582",
+        "timestamp": "2026-11-26T06:59:45.134087+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "1db58fa7-7fa3-4d5c-836c-7607e42edeb1",
+        "timestamp": "2026-11-26T06:59:48.493634+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "7503b829-96e3-4dca-bb4e-77e68409f960",
+        "timestamp": "2026-11-26T06:59:48.505144+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 88,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "2fa8bd7a-c52c-4d04-8c43-6d25d03f2238",
+        "timestamp": "2026-11-26T06:59:48.515093+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 21,
+        "risk_level": "LOW",
+        "detection_confidence": 88,
+        "trend": "DECREASING",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "fdbeac84-ba57-4f67-b8b4-771cb722050c",
+        "timestamp": "2026-11-26T06:59:51.315115+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "77ee2404-cd7a-43d3-9c4b-73da702d59ca",
+        "timestamp": "2026-11-26T06:59:52.553325+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 20,
+        "risk_level": "LOW",
+        "detection_confidence": 88,
+        "trend": "DECREASING",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "7336e963-2c2f-4f3d-ab8d-979812f87038",
+        "timestamp": "2026-11-26T06:59:52.556773+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "12d0db5f-3535-4bcb-aa8e-912adc68d73a",
+        "timestamp": "2026-11-26T06:59:54.570247+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 75,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "6ddd754f-fadd-4a12-8cff-1078bbd563ff",
+        "timestamp": "2026-11-26T06:59:56.593815+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 35,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing.",
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "fa162923-f2fc-40eb-8dcb-1f55b15a5c44",
+        "timestamp": "2026-11-26T06:59:56.606952+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 31,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 95,
+        "trend": "STABLE",
+        "evidence": [
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "9014fc6a-f6b6-4647-ae9b-afcd3d1562a4",
+        "timestamp": "2026-11-26T06:59:56.612609+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "bb16da7f-9c40-4417-812a-55465a519b03",
+        "timestamp": "2026-11-26T06:59:56.621101+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "d7207713-a017-4a1c-b32d-c737e5c4a00a",
+        "timestamp": "2026-11-26T06:59:56.641359+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "885eb42e-df05-405a-944a-5096b7514259",
+        "timestamp": "2026-11-26T06:59:56.654193+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 88,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "737c3fdf-3cc1-4d17-8bfd-0240e1d91ec1",
+        "timestamp": "2026-11-26T06:59:59.518959+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "17a15740-353f-407c-9d16-278a11b953ad",
+        "timestamp": "2026-11-26T07:00:00.676672+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "67d27336-7ed5-4ece-84fc-895f81626454",
+        "timestamp": "2026-11-26T07:00:00.688059+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "4ba80ba9-f61c-4aaa-a2b3-f7d865220c64",
+        "timestamp": "2026-11-26T07:00:01.756798+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "8a9e5a02-e373-44f0-82b3-177f17bb703f",
+        "timestamp": "2026-11-26T07:00:02.415853+00:00",
+        "event_type": "WIFI_CHANGED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 65,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "b93b5fc1-3ff8-4a4a-850c-1dd11f4bf122",
+        "timestamp": "2026-11-26T07:00:02.707910+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 88,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "169137cd-2db8-4e76-a69d-3037022c5d23",
+        "timestamp": "2026-11-26T07:00:02.717799+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 88,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "32ab1af9-ecfa-40c3-bdd6-f8ec6ab17260",
+        "timestamp": "2026-11-26T07:00:03.979657+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "a308783e-031a-47f0-b32b-97ffe73f46dd",
+        "timestamp": "2026-11-26T07:00:04.759646+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 75,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "3f3f7b76-d45a-4abf-91d6-9e453f814d25",
+        "timestamp": "2026-11-26T07:00:04.763896+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "7290932f-08f6-4ab9-9f90-47429f1fe9ae",
+        "timestamp": "2026-11-26T07:00:04.777214+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 75,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "1a323fc8-b1e6-40b8-aef7-1f067974c10d",
+        "timestamp": "2026-11-26T07:00:04.793724+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 65,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "33f045c2-2a45-409c-bdbc-e44ded527736",
+        "timestamp": "2026-11-26T07:00:04.804844+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "4d0ef5f4-8a9b-40fd-9c72-d8a70cc0cdcd",
+        "timestamp": "2026-11-26T07:00:04.813062+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "af04742e-8db5-484d-ba52-a0fb01748763",
+        "timestamp": "2026-11-26T07:00:04.828370+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "83892ef6-1cf3-408c-aa53-463b2a84ec34",
+        "timestamp": "2026-11-26T07:00:06.164230+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "3bb49a8b-e7ec-428c-9ade-a56d20a2536d",
+        "timestamp": "2026-11-26T07:00:06.854205+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "95cf691c-61d8-4ee0-a556-1a4ac17faff2",
+        "timestamp": "2026-11-26T07:00:06.876198+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "91302820-ba29-4d93-a429-af366454cf0b",
+        "timestamp": "2026-11-26T07:00:06.891326+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "13a70810-e862-45e1-8cc9-26211b06219b",
+        "timestamp": "2026-11-26T07:00:06.914966+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "557eaf6d-d3ef-4cc1-aefa-fd05c2187822",
+        "timestamp": "2026-11-26T07:00:06.930123+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "9980e1a6-ff68-40c9-be85-7e4060b3ddd6",
+        "timestamp": "2026-11-26T07:00:06.950256+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 49,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 97,
+        "trend": "ESCALATING",
+        "evidence": [
+            "Behavioral deviation score: 30/100.",
+            "Threat trajectory score: 30/100.",
+            "Threat trajectory is escalating.",
+            "Previously unseen network destination"
+        ]
+    },
+    {
+        "event_id": "a3d48d6f-52e8-4663-8301-57f72c685be3",
+        "timestamp": "2026-11-26T07:00:06.958729+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "fb60597d-bf3f-4ea1-8b69-772885831cda",
+        "timestamp": "2026-11-26T07:00:06.970091+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 65,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "2fba004b-e397-4c2f-9080-d584ffcdb55a",
+        "timestamp": "2026-11-26T07:00:06.996287+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "48cf7999-0baf-4a42-b3dd-908ef23de9a4",
+        "timestamp": "2026-11-26T07:00:07.007366+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 36,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing.",
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "fd4d8f7c-9692-432b-a881-dc9bb59d1b84",
+        "timestamp": "2026-11-26T07:00:07.012541+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "323b487d-ed5e-4fde-8561-f31f41e4ac8d",
+        "timestamp": "2026-11-26T07:00:07.030407+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 22,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "DECREASING",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "36ce5038-dcbd-495e-b989-0086914e1784",
+        "timestamp": "2026-11-26T07:00:07.042771+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 75,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "f3a84041-6ddb-4616-84bc-f3bd0f574c1d",
+        "timestamp": "2026-11-26T07:00:07.053348+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 49,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 97,
+        "trend": "ESCALATING",
+        "evidence": [
+            "Behavioral deviation score: 30/100.",
+            "Threat trajectory score: 30/100.",
+            "Threat trajectory is escalating.",
+            "Previously unseen network destination"
+        ]
+    },
+    {
+        "event_id": "9ffc0f87-dd8d-42c8-a989-7055d8fee05e",
+        "timestamp": "2026-11-26T07:00:08.326725+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "6529e352-f7b4-4427-bc51-3fdda7c29456",
+        "timestamp": "2026-11-26T07:00:09.075699+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 51,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 77,
+        "trend": "ESCALATING",
+        "evidence": [
+            "Behavioral deviation score: 30/100.",
+            "Threat trajectory score: 35/100.",
+            "Threat trajectory is escalating.",
+            "Previously unseen network destination"
+        ]
+    },
+    {
+        "event_id": "cd2e19e4-d2e3-449e-bf49-193f98a6b064",
+        "timestamp": "2026-11-26T07:00:09.088360+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 22,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "DECREASING",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "f8b5c14e-650d-4bde-9aac-f2231f1acd60",
+        "timestamp": "2026-11-26T07:00:09.105484+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 21,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "349ee44e-3958-4180-ad2d-471dbe632bd6",
+        "timestamp": "2026-11-26T07:00:09.111211+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 22,
+        "risk_level": "LOW",
+        "detection_confidence": 75,
+        "trend": "DECREASING",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "e269a8e5-0e80-4bba-918c-a6de4b576307",
+        "timestamp": "2026-11-26T07:00:09.131327+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "e5ea4f4f-e537-4d23-89f2-512477d25d19",
+        "timestamp": "2026-11-26T07:00:09.139008+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "8c791d12-764d-4ac4-a79c-d855cc138511",
+        "timestamp": "2026-11-26T07:00:09.164221+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 75,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "003b9fd5-65d0-4cbd-9dfa-4b025f9d1de0",
+        "timestamp": "2026-11-26T07:00:10.488396+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "c683b5dd-77a6-4e98-b73a-89a7290426c0",
+        "timestamp": "2026-11-26T07:00:12.654801+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "1f1ad2f5-9111-4565-aa9f-f93b1233dff1",
+        "timestamp": "2026-11-26T07:00:12.796016+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "fb7df5d6-2f6b-4cd8-991a-5c3f0b752949",
+        "timestamp": "2026-11-26T07:00:13.197846+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "cf27941e-f5b4-4896-b88e-860295744b53",
+        "timestamp": "2026-11-26T07:00:13.209582+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "f92332a0-1480-4ed7-b7f5-90a02c6bf63f",
+        "timestamp": "2026-11-26T07:00:13.225072+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "4c54b539-8044-47f8-95db-aa5a69f1e8ac",
+        "timestamp": "2026-11-26T07:00:13.242761+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 21,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "DECREASING",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "9e50d6b1-1fa3-4a99-b585-0366a7ee843c",
+        "timestamp": "2026-11-26T07:00:14.949254+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "105125ae-73f1-461c-a6bd-314820e53f2b",
+        "timestamp": "2026-11-26T07:00:15.275585+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "144b9ab7-bd2b-4c11-b98e-b2365f7e64bf",
+        "timestamp": "2026-11-26T07:00:15.282411+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "ff16981d-5c22-45e7-9bc2-81a5922b97bb",
+        "timestamp": "2026-11-26T07:00:15.288803+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 75,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "04693d01-3f27-46ab-b7c0-33d2546c94cd",
+        "timestamp": "2026-11-26T07:00:17.339249+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "583fc645-7481-4939-ba5f-9812a718bef6",
+        "timestamp": "2026-11-26T07:00:17.339485+00:00",
+        "event_type": "FILE_MODIFIED",
+        "threat_risk": 15,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "File activity observed"
+        ]
+    },
+    {
+        "event_id": "0452c468-21e2-4311-a120-1ecb2abd8286",
+        "timestamp": "2026-11-26T07:00:17.348998+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 36,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing.",
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "d1153f94-0824-4afd-8d34-b492bf2383b6",
+        "timestamp": "2026-11-26T07:00:17.364289+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 20,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "975f7e0a-0233-4b1c-9845-bb948bfcb7f3",
+        "timestamp": "2026-11-26T07:00:17.613360+00:00",
+        "event_type": "FILE_MODIFIED",
+        "threat_risk": 15,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "File activity observed"
+        ]
+    },
+    {
+        "event_id": "b6590e19-5a45-417e-9fab-b4a180de9b08",
+        "timestamp": "2026-11-26T07:00:17.701541+00:00",
+        "event_type": "FILE_MODIFIED",
+        "threat_risk": 15,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "File activity observed"
+        ]
+    },
+    {
+        "event_id": "be7a75b2-2160-4afc-a605-471f0c2981f4",
+        "timestamp": "2026-11-26T07:00:17.705420+00:00",
+        "event_type": "FILE_MODIFIED",
+        "threat_risk": 15,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "File activity observed"
+        ]
+    },
+    {
+        "event_id": "a93241b9-6ea5-40c8-a60f-7a733e61cfee",
+        "timestamp": "2026-11-26T07:00:17.707353+00:00",
+        "event_type": "FILE_MODIFIED",
+        "threat_risk": 15,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "File activity observed"
+        ]
+    },
+    {
+        "event_id": "65cf3629-0804-48fa-ac27-a2fa95f2490c",
+        "timestamp": "2026-11-26T07:00:17.730873+00:00",
+        "event_type": "FILE_MODIFIED",
+        "threat_risk": 15,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "File activity observed"
+        ]
+    },
+    {
+        "event_id": "e3c23ef6-826b-4949-b347-0f06a2663b5f",
+        "timestamp": "2026-11-26T07:00:17.790221+00:00",
+        "event_type": "FILE_MODIFIED",
+        "threat_risk": 15,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "File activity observed"
+        ]
+    },
+    {
+        "event_id": "b4fbd263-ac26-4dae-87c9-57447c5c8fbd",
+        "timestamp": "2026-11-26T07:00:17.824727+00:00",
+        "event_type": "FILE_MODIFIED",
+        "threat_risk": 15,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "File activity observed"
+        ]
+    },
+    {
+        "event_id": "ebfdb81a-12a9-43ca-a66c-ba466651783f",
+        "timestamp": "2026-11-26T07:00:17.828097+00:00",
+        "event_type": "FILE_MODIFIED",
+        "threat_risk": 15,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "File activity observed"
+        ]
+    },
+    {
+        "event_id": "ebdc41f1-0084-4c0f-9895-7ceb441839f3",
+        "timestamp": "2026-11-26T07:00:17.849142+00:00",
+        "event_type": "FILE_MODIFIED",
+        "threat_risk": 15,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "File activity observed"
+        ]
+    },
+    {
+        "event_id": "32eb0bd8-1b73-4db5-8954-9fe0d0db4a31",
+        "timestamp": "2026-11-26T07:00:19.126397+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "90daf54a-1ffd-4200-922d-f3ef4876ab5d",
+        "timestamp": "2026-11-26T07:00:19.274498+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "8bacc22f-4f31-49b8-ad27-374ed28e7701",
+        "timestamp": "2026-11-26T07:00:19.383727+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 46,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 47,
+        "trend": "STABLE",
+        "evidence": [
+            "Behavioral deviation score: 30/100.",
+            "Threat trajectory score: 50/100.",
+            "Previously unseen network destination"
+        ]
+    },
+    {
+        "event_id": "2ba4ac38-287d-4344-9d68-819e870cd96b",
+        "timestamp": "2026-11-26T07:00:19.405596+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 49,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 97,
+        "trend": "ESCALATING",
+        "evidence": [
+            "Behavioral deviation score: 30/100.",
+            "Threat trajectory score: 30/100.",
+            "Threat trajectory is escalating.",
+            "Previously unseen network destination"
+        ]
+    },
+    {
+        "event_id": "96dc5160-83f6-497b-a962-38163de08948",
+        "timestamp": "2026-11-26T07:00:21.421969+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 18,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "37dbec2a-8fc5-46ce-9ff3-53f8c11e827e",
+        "timestamp": "2026-11-26T07:00:23.467804+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 22,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "DECREASING",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "293a87d4-9aff-4300-8853-10f5ea36e79d",
+        "timestamp": "2026-11-26T07:00:23.480043+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 21,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "d0157ebc-2499-47d0-95c9-72febf646a03",
+        "timestamp": "2026-11-26T07:00:23.494251+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 20,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "DECREASING",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "adce2c0b-8d02-4fed-849e-8a35e5fc9e90",
+        "timestamp": "2026-11-26T07:00:23.519116+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 20,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "db8ac066-2f03-42f5-a398-d6da65f3d422",
+        "timestamp": "2026-11-26T07:00:27.574498+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 20,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "DECREASING",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "ca47ac2c-0344-492b-bb45-0eadfd6268ff",
+        "timestamp": "2026-11-26T07:00:27.594313+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "47378195-5c29-4ff6-9e94-9ce1caf22aeb",
+        "timestamp": "2026-11-26T07:00:27.605944+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "2fb46d27-b388-47af-ae50-fc5ce2390a64",
+        "timestamp": "2026-11-26T07:00:27.620274+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 20,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "DECREASING",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "805f14ff-6b8b-46d9-96b0-2d1d609ff231",
+        "timestamp": "2026-11-26T07:00:27.640551+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 36,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing.",
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "5a5b59cd-6648-43c6-8aae-c55907e6690f",
+        "timestamp": "2026-11-26T07:00:27.646621+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "84984569-f21d-4560-895a-bac16536a86c",
+        "timestamp": "2026-11-26T07:00:27.660023+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 31,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 95,
+        "trend": "STABLE",
+        "evidence": [
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "ca764488-4642-4d0a-bca8-adff0209d636",
+        "timestamp": "2026-11-26T07:00:31.719086+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "6ca5785b-275f-423e-88bc-fa70f78a5fb8",
+        "timestamp": "2026-11-26T07:00:31.759282+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 21,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "DECREASING",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "a5747142-dc5d-4228-8999-c14480fb675f",
+        "timestamp": "2026-11-26T07:00:31.774720+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "85ea087f-de8d-4c12-8117-83760c04dfab",
+        "timestamp": "2026-11-26T07:00:31.792426+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 20,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "91f992d9-476d-4f13-b60b-42088d855f55",
+        "timestamp": "2026-11-26T07:00:31.864128+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "dd9152b6-399e-4628-89e3-84bc072f7c78",
+        "timestamp": "2026-11-26T07:00:33.815368+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "68fc0410-2453-4b06-8ceb-932fec77bb57",
+        "timestamp": "2026-11-26T07:00:36.048750+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "73c56611-2651-4684-a6cc-05cebc2c8a4c",
+        "timestamp": "2026-11-26T07:00:37.848245+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "cfd5eb2c-13af-4aa6-b579-845a660d283d",
+        "timestamp": "2026-11-26T07:00:37.861916+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 65,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "ab4a3599-db26-41d2-89e9-c58727817d96",
+        "timestamp": "2026-11-26T07:00:37.865418+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 35,
+        "risk_level": "MEDIUM",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing.",
+            "Previously unseen network port"
+        ]
+    },
+    {
+        "event_id": "b75b082d-f226-4b8f-8184-50d8bd9140db",
+        "timestamp": "2026-11-26T07:00:37.866314+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "a5679062-cf3a-44bd-a5e7-b141ad443a17",
+        "timestamp": "2026-11-26T07:00:37.867133+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "0c87dab2-8490-4a1d-bae2-32eac4dc14b9",
+        "timestamp": "2026-11-26T07:00:41.890286+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    },
+    {
+        "event_id": "f8e9117e-2c59-43bd-a850-32d6bdf91c5c",
+        "timestamp": "2026-11-26T07:00:41.891113+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 20,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "DECREASING",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "fe31a836-4fbc-4318-b28e-79368d874383",
+        "timestamp": "2026-11-26T07:00:42.256753+00:00",
+        "event_type": "PROCESS_STARTED",
+        "threat_risk": 14,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "11319d2f-0c01-4f41-ae52-c27681d36980",
+        "timestamp": "2026-11-26T07:00:45.911433+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 19,
+        "risk_level": "LOW",
+        "detection_confidence": 45,
+        "trend": "STABLE",
+        "evidence": [
+            "No strong contextual risk signals were observed."
+        ]
+    },
+    {
+        "event_id": "930568de-0ab4-45bc-bc25-e0a720dc0fb2",
+        "timestamp": "2026-11-26T07:00:47.926732+00:00",
+        "event_type": "NETWORK_CONNECTION",
+        "threat_risk": 24,
+        "risk_level": "LOW",
+        "detection_confidence": 95,
+        "trend": "INCREASING",
+        "evidence": [
+            "Threat trajectory is increasing."
+        ]
+    }
+]

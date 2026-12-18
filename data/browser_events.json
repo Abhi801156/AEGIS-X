@@ -1,0 +1,157 @@
+[
+  {
+    "event_id": "BROWSER-TEST-20261013-01",
+    "timestamp": "2026-10-13T08:30:00Z",
+    "url": "http://192.0.2.1/login",
+    "hostname": "192.0.2.1",
+    "risk_score": 30,
+    "risk_level": "MEDIUM",
+    "decision": "MONITOR",
+    "reasons": [
+      "Synthetic integration test",
+      "Numeric IPv4 hostname",
+      "HTTP connection"
+    ],
+    "extension_version": "0.1.0",
+    "received_at": "2026-10-13T12:48:49.679957+00:00"
+  },
+  {
+    "event_id": "BROWSER-TEST-20261013-01",
+    "timestamp": "2026-10-13T08:30:00Z",
+    "url": "http://192.0.2.1/login",
+    "hostname": "192.0.2.1",
+    "risk_score": 30,
+    "risk_level": "MEDIUM",
+    "decision": "MONITOR",
+    "reasons": [
+      "Synthetic integration test",
+      "Numeric IPv4 hostname",
+      "HTTP connection"
+    ],
+    "extension_version": "0.1.0",
+    "received_at": "2026-10-13T12:48:54.397169+00:00"
+  },
+  {
+    "event_id": "BROWSER-EXT-TEST-1791896847788",
+    "timestamp": "2026-10-13T13:07:27.788Z",
+    "url": "https://example.com/",
+    "hostname": "example.com",
+    "risk_score": 30,
+    "risk_level": "MEDIUM",
+    "decision": "MONITOR",
+    "reasons": [
+      "Synthetic extension integration test"
+    ],
+    "extension_version": "0.1.0",
+    "received_at": "2026-10-13T13:07:27.804260+00:00"
+  },
+  {
+    "event_id": "BROWSER-EXT-TEST-4a118bf9-acec-4841-a1e2-5b01acc0141e",
+    "timestamp": "2026-10-13T13:34:55.620Z",
+    "url": "http://192.0.2.55/",
+    "hostname": "192.0.2.55",
+    "risk_score": 30,
+    "risk_level": "MEDIUM",
+    "decision": "MONITOR",
+    "reasons": [
+      "Synthetic reporting-path test; no page navigation was performed.",
+      "Website uses a numeric IPv4 address instead of a domain name.",
+      "Page uses HTTP rather than HTTPS; this alone does not indicate phishing."
+    ],
+    "extension_version": "0.1.0",
+    "received_at": "2026-10-13T13:34:55.625563+00:00"
+  },
+  {
+    "event_id": "BROWSER-EXT-TEST-515bd0a4-3c26-4ada-bef9-40e9194eef62",
+    "timestamp": "2026-10-13T13:36:13.727Z",
+    "url": "http://192.0.2.55/",
+    "hostname": "192.0.2.55",
+    "risk_score": 30,
+    "risk_level": "MEDIUM",
+    "decision": "MONITOR",
+    "reasons": [
+      "Synthetic reporting-path test; no page navigation was performed.",
+      "Website uses a numeric IPv4 address instead of a domain name.",
+      "Page uses HTTP rather than HTTPS; this alone does not indicate phishing."
+    ],
+    "extension_version": "0.1.0",
+    "received_at": "2026-10-13T13:36:13.731879+00:00"
+  },
+  {
+    "event_id": "BROWSER-EXT-TEST-4bfe5051-5afb-4337-ba92-3f50ffa1a5a7",
+    "timestamp": "2026-10-13T13:37:32.231Z",
+    "url": "http://192.0.2.55/",
+    "hostname": "192.0.2.55",
+    "risk_score": 30,
+    "risk_level": "MEDIUM",
+    "decision": "MONITOR",
+    "reasons": [
+      "Synthetic reporting-path test; no page navigation was performed.",
+      "Website uses a numeric IPv4 address instead of a domain name.",
+      "Page uses HTTP rather than HTTPS; this alone does not indicate phishing."
+    ],
+    "extension_version": "0.1.0",
+    "received_at": "2026-10-13T13:37:32.234663+00:00"
+  },
+  {
+    "event_id": "BROWSER-EXT-TEST-1fddbadc-c584-4788-b8c5-1ea3630f3edd",
+    "timestamp": "2026-10-25T06:36:34.197Z",
+    "url": "http://192.0.2.55/",
+    "hostname": "192.0.2.55",
+    "risk_score": 30,
+    "risk_level": "MEDIUM",
+    "decision": "MONITOR",
+    "reasons": [
+      "Synthetic reporting-path test; no page navigation was performed.",
+      "Website uses a numeric IPv4 address instead of a domain name.",
+      "Page uses HTTP rather than HTTPS; this alone does not indicate phishing."
+    ],
+    "extension_version": "0.1.0",
+    "received_at": "2026-10-25T06:36:34.204764+00:00"
+  },
+  {
+    "event_id": "BROWSER-26af8e83-55e1-4d61-9316-d06c816e3315",
+    "timestamp": "2026-10-25T06:44:15.515Z",
+    "url": "https://accounts.google.com/",
+    "hostname": "accounts.google.com",
+    "risk_score": 30,
+    "risk_level": "MEDIUM",
+    "decision": "MONITOR",
+    "reasons": [
+      "Hostname contains a sensitive-action term (account) combined with other hostname indicators.",
+      "URL path appears to point to an executable or script download."
+    ],
+    "extension_version": "0.1.0",
+    "received_at": "2026-10-25T06:44:15.521929+00:00"
+  },
+  {
+    "event_id": "BROWSER-acf8866b-8710-404e-82c1-e80e1688f997",
+    "timestamp": "2026-10-25T06:47:15.031Z",
+    "url": "https://accounts.google.com/",
+    "hostname": "accounts.google.com",
+    "risk_score": 30,
+    "risk_level": "MEDIUM",
+    "decision": "MONITOR",
+    "reasons": [
+      "Hostname contains a sensitive-action term (account) combined with other hostname indicators.",
+      "URL path appears to point to an executable or script download."
+    ],
+    "extension_version": "0.1.0",
+    "received_at": "2026-10-25T06:47:15.039020+00:00"
+  },
+  {
+    "event_id": "BROWSER-4351f17a-6305-4d5d-ad4e-9548f4ff5bd8",
+    "timestamp": "2026-10-25T07:00:49.807Z",
+    "url": "https://accounts.google.com/",
+    "hostname": "accounts.google.com",
+    "risk_score": 30,
+    "risk_level": "MEDIUM",
+    "decision": "MONITOR",
+    "reasons": [
+      "Hostname contains a sensitive-action term (account) combined with other hostname indicators.",
+      "URL path appears to point to an executable or script download."
+    ],
+    "extension_version": "0.1.0",
+    "received_at": "2026-10-25T07:00:49.813146+00:00"
+  }
+]

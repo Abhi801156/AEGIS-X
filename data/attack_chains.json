@@ -1,0 +1,4002 @@
+[
+    {
+        "chain_id": "CHAIN-20261027173800062430",
+        "created_at": "2026-10-27T17:38:00.062456+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 12428,
+        "process_name": "svchost.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "e730de38-aee0-4063-9da3-067821a3932a"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "00bfa396-be1a-4677-9e54-9062e6a43a92"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261027173821087187",
+        "created_at": "2026-10-27T17:38:21.087209+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 12428,
+        "process_name": "svchost.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "e730de38-aee0-4063-9da3-067821a3932a"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "24793497-92bb-4bbc-b1b5-ff8914e97684"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261027173843917149",
+        "created_at": "2026-10-27T17:38:43.917173+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 12428,
+        "process_name": "svchost.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "e730de38-aee0-4063-9da3-067821a3932a"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "9afc35db-9e66-446e-b039-ea66def9d301"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261027173913235969",
+        "created_at": "2026-10-27T17:39:13.236015+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 12428,
+        "process_name": "svchost.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "e730de38-aee0-4063-9da3-067821a3932a"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "e88160c0-ef55-44de-bcc9-220c091170cd"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261027174635189466",
+        "created_at": "2026-10-27T17:46:35.189488+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 5808,
+        "process_name": "Code.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "586e7190-f5a3-41b2-abb5-4532de6c2df0"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "0f77c89e-bc39-4894-af1a-be03582db4d9"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261027174638133306",
+        "created_at": "2026-10-27T17:46:38.133325+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 5808,
+        "process_name": "Code.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "586e7190-f5a3-41b2-abb5-4532de6c2df0"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "4ad90f29-9d29-465f-bad3-5d09f146351a"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261027174638473109",
+        "created_at": "2026-10-27T17:46:38.473130+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 5808,
+        "process_name": "Code.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "586e7190-f5a3-41b2-abb5-4532de6c2df0"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "47e38d66-229e-496d-bbbf-60729ba2431c"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261027174657469739",
+        "created_at": "2026-10-27T17:46:57.469756+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 23312,
+        "process_name": "Code.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "e82a30af-ff0d-4b5a-8a2f-db88a2ac07ae"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "3ee74045-64ac-4a20-9707-c89087c6bd3c"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261027174812832254",
+        "created_at": "2026-10-27T17:48:12.832274+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 5604,
+        "process_name": "OneDriveStandaloneUpdater.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "719d4382-09cf-4602-80af-99f71998f9e0"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "fe9dfb39-0054-4386-9fea-d99228a2173c"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261027175444929241",
+        "created_at": "2026-10-27T17:54:44.929265+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 484,
+        "process_name": "scanner.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "830490ac-9d60-4efb-a5f3-defbe2c1fec2"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "bfbbb1dc-d721-422e-acb4-f381b29769b4"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261027175446831833",
+        "created_at": "2026-10-27T17:54:46.831867+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 484,
+        "process_name": "scanner.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "830490ac-9d60-4efb-a5f3-defbe2c1fec2"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "319ca134-0932-49f7-ac4a-4e96f735d7c3"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261027175447460412",
+        "created_at": "2026-10-27T17:54:47.460443+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 14432,
+        "process_name": "scanner.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "464b45a2-fde2-4c72-896b-cd548fb94a81"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "f456eaf5-6432-4f04-aa42-368bd87aa56c"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261027175448174151",
+        "created_at": "2026-10-27T17:54:48.174187+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 14432,
+        "process_name": "scanner.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "464b45a2-fde2-4c72-896b-cd548fb94a81"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "38f0db66-3eb0-4b5c-abb0-cfaab58a3bdf"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261027175500698105",
+        "created_at": "2026-10-27T17:55:00.698139+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 14432,
+        "process_name": "scanner.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "464b45a2-fde2-4c72-896b-cd548fb94a81"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "95566f96-5376-4666-aa6f-a0007d588e81"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261027175505026300",
+        "created_at": "2026-10-27T17:55:05.026324+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 14432,
+        "process_name": "scanner.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "464b45a2-fde2-4c72-896b-cd548fb94a81"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "a738b9aa-e181-466c-b14e-f81160273276"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261027175506270094",
+        "created_at": "2026-10-27T17:55:06.270128+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 484,
+        "process_name": "scanner.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "830490ac-9d60-4efb-a5f3-defbe2c1fec2"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "b2b5d9a7-87b3-4729-b53b-6db4e6b30da8"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261027175506886097",
+        "created_at": "2026-10-27T17:55:06.886126+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 484,
+        "process_name": "scanner.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "830490ac-9d60-4efb-a5f3-defbe2c1fec2"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "809564d9-42d2-4309-a1c9-3d90990ed53e"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261030064050415344",
+        "created_at": "2026-10-30T06:40:50.415373+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 29532,
+        "process_name": "python.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "d1ed785d-1ee6-4a99-82b9-aa1f4740bb2b"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "5632a6b0-fb7c-470e-a73c-d0fbff7903ac"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261030064051077665",
+        "created_at": "2026-10-30T06:40:51.077698+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 28160,
+        "process_name": "python.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "e34b995b-1047-4a63-9fac-348487ca84e9"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "2c1342d6-47be-4922-ae74-3b3471cf3466"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261030064051782139",
+        "created_at": "2026-10-30T06:40:51.782168+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 28160,
+        "process_name": "python.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "e34b995b-1047-4a63-9fac-348487ca84e9"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "b0908b97-b3d6-45fa-a7ea-21cb36e7f054"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261030064057182652",
+        "created_at": "2026-10-30T06:40:57.182683+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 17808,
+        "process_name": "node.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "0fd5bb81-abe2-458f-9a1f-bb6d8850856b"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "95220b60-980b-4ab1-819c-5aa62a1597dd"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261030064057822559",
+        "created_at": "2026-10-30T06:40:57.822589+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 22736,
+        "process_name": "cmd.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "95220b60-980b-4ab1-819c-5aa62a1597dd"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "5d71a971-fed6-476a-ab71-0c92d4f8696e"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261030064156217578",
+        "created_at": "2026-10-30T06:41:56.217617+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 20136,
+        "process_name": "python.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "0aab9b2e-9dc7-4a3c-a0b2-eb1e3bb518c6"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "3d032bf4-9aec-4095-9ac5-ea17dfcb2b9d"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261030064607063420",
+        "created_at": "2026-10-30T06:46:07.063485+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 2248,
+        "process_name": "node_repl.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "2feae2fb-87fb-427b-ae3b-6e64da64b7cd"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "7f0a3606-8561-4ce9-8331-f1ab70aa9e54"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261030064609738151",
+        "created_at": "2026-10-30T06:46:09.738208+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 20232,
+        "process_name": "node.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "479bcee3-6da2-45d4-8dc9-e6367804fedf"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "1cb1e64f-ab73-424f-8160-576d4fe0de9d"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261030064612459344",
+        "created_at": "2026-10-30T06:46:12.459395+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 11632,
+        "process_name": "cmd.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "e40d6d47-7f58-4ee9-8d41-4072e165cf4e"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "11d88638-d322-4c8e-958a-d5eb1df532de"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261030064717682253",
+        "created_at": "2026-10-30T06:47:17.682301+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 26112,
+        "process_name": "updater.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "e105e240-abb3-40a8-ba26-778a91aa3288"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "445d15d0-126e-4074-a266-1ea7ec24e19e"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261030064720408781",
+        "created_at": "2026-10-30T06:47:20.408842+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 31060,
+        "process_name": "powershell.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "72b23a51-7835-4c20-a730-cea201280c54"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "32446738-3b10-4de6-bc33-fe03948cf0da"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261030065100573362",
+        "created_at": "2026-10-30T06:51:00.573421+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 8972,
+        "process_name": "wermgr.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "4294a31b-f6fa-4ec8-a1ad-426d84309cce"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "14437a37-e1d3-4e6a-9e67-aba91391e85a"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261030065304963427",
+        "created_at": "2026-10-30T06:53:04.963459+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 8972,
+        "process_name": "wermgr.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "4294a31b-f6fa-4ec8-a1ad-426d84309cce"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "9e3b5733-f7d3-4c8f-ab18-f66e2140746e"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125174939686837",
+        "created_at": "2026-11-25T17:49:39.686876+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 14320,
+        "process_name": "powershell.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "2a1f43ec-c90d-45e0-93a6-6fcc2f13672b"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "8028781d-a7e2-4d63-9f63-ff522e6f4299"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125174942462084",
+        "created_at": "2026-11-25T17:49:42.462221+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 26760,
+        "process_name": "python.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "ca34cb98-fd33-46ea-8e4a-808282c8f3bb"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "e9711add-2a69-4b65-ab90-9e80e0c3dcb6"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125174950193526",
+        "created_at": "2026-11-25T17:49:50.193567+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 17232,
+        "process_name": "python.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "e9711add-2a69-4b65-ab90-9e80e0c3dcb6"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "702ab6d9-f764-4125-a756-4460ff82f5cd"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125175006187655",
+        "created_at": "2026-11-25T17:50:06.187784+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 17232,
+        "process_name": "python.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "e9711add-2a69-4b65-ab90-9e80e0c3dcb6"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "e52ab4a9-9215-4ed4-8151-cb8018168cca"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125175027524083",
+        "created_at": "2026-11-25T17:50:27.524114+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 22752,
+        "process_name": "powershell.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "b71779eb-b1f2-41f2-8227-7fcab9f706ab"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "68221a74-ce9c-44a2-9ed2-7e0e931a69ab"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125175029045056",
+        "created_at": "2026-11-25T17:50:29.045085+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 18888,
+        "process_name": "node.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "68221a74-ce9c-44a2-9ed2-7e0e931a69ab"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "3fd9584e-56bd-48bc-93e7-e33a527a3c73"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125175029763223",
+        "created_at": "2026-11-25T17:50:29.763251+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 23380,
+        "process_name": "cmd.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "3fd9584e-56bd-48bc-93e7-e33a527a3c73"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "aabdedb6-7109-44e5-8e74-e244b7f39031"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125175111955503",
+        "created_at": "2026-11-25T17:51:11.955533+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 4724,
+        "process_name": "powershell.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "a3dd2aa0-23f2-4877-bc22-db01326b7da9"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "3f50e9ea-b3b1-4f04-94e5-37aa71de45c8"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125175219675686",
+        "created_at": "2026-11-25T17:52:19.675706+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 4724,
+        "process_name": "powershell.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "a3dd2aa0-23f2-4877-bc22-db01326b7da9"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "3ce363c4-5edc-4f55-af93-f2b15ab4e4f3"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125175257339266",
+        "created_at": "2026-11-25T17:52:57.339405+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 4724,
+        "process_name": "powershell.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "a3dd2aa0-23f2-4877-bc22-db01326b7da9"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "d3098419-682c-4eed-ad13-bf5421796933"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125175550550298",
+        "created_at": "2026-11-25T17:55:50.550323+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 7508,
+        "process_name": "svchost.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "236ba150-c73f-4ae7-85f6-1f5567688682"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "06873dfd-a1f7-40b1-8ad3-6b0faecdb757"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125175553867296",
+        "created_at": "2026-11-25T17:55:53.867321+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 23192,
+        "process_name": "backgroundTaskHost.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "021b9a47-ee77-41ef-903f-312c66f8d95a"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "804a901f-02fd-4e3d-8905-837278868c40"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125175554318651",
+        "created_at": "2026-11-25T17:55:54.318675+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 23192,
+        "process_name": "backgroundTaskHost.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "021b9a47-ee77-41ef-903f-312c66f8d95a"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "812044e7-d61c-44af-b735-d81d25030476"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125175936185914",
+        "created_at": "2026-11-25T17:59:36.185940+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 29380,
+        "process_name": "python.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "5276d1ac-4eec-4985-9290-7a28a5b176e1"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "e8511bbc-4f98-4ab4-a908-6f45c7ab9f3f"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125181050474421",
+        "created_at": "2026-11-25T18:10:50.474454+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 3552,
+        "process_name": null,
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "a5bb5c32-3b9c-4610-8911-cb16ca080213"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "a3d33245-8293-4cb0-8eb1-5c55225bfc34"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125181059797211",
+        "created_at": "2026-11-25T18:10:59.797253+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 3552,
+        "process_name": null,
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "a5bb5c32-3b9c-4610-8911-cb16ca080213"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "be25ba72-2a58-4aef-a41d-075fe7be9c90"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125181122513464",
+        "created_at": "2026-11-25T18:11:22.513494+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 3552,
+        "process_name": null,
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "a5bb5c32-3b9c-4610-8911-cb16ca080213"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "3e4e6466-b68f-48c0-8adc-302c6af8be88"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125181522580775",
+        "created_at": "2026-11-25T18:15:22.580808+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 29224,
+        "process_name": "CodeSetup-stable-661626d0e72f97806550790a98fb87116c9db825.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "27af4672-ef50-4939-b57b-a63768ce5a54"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "c92af8b6-b07e-4767-aa1e-0bcf39b684e5"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125181529907226",
+        "created_at": "2026-11-25T18:15:29.907287+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 24092,
+        "process_name": "CodeSetup-stable-661626d0e72f97806550790a98fb87116c9db825.tmp",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "c92af8b6-b07e-4767-aa1e-0bcf39b684e5"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "673834f6-6405-4af9-9adc-a09137f09d7d"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125181637788092",
+        "created_at": "2026-11-25T18:16:37.788128+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 24092,
+        "process_name": "CodeSetup-stable-661626d0e72f97806550790a98fb87116c9db825.tmp",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "c92af8b6-b07e-4767-aa1e-0bcf39b684e5"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "2126c203-aa6d-420a-9b1d-45cd50e3d71f"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125181638798883",
+        "created_at": "2026-11-25T18:16:38.798922+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 27776,
+        "process_name": "powershell.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "2126c203-aa6d-420a-9b1d-45cd50e3d71f"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "f53e8a6b-5460-44b6-b835-98fb49276cb8"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125181643134258",
+        "created_at": "2026-11-25T18:16:43.134295+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 24092,
+        "process_name": "CodeSetup-stable-661626d0e72f97806550790a98fb87116c9db825.tmp",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "c92af8b6-b07e-4767-aa1e-0bcf39b684e5"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "61a8197e-b97b-4734-979c-0e19bbf8e01c"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125181643848353",
+        "created_at": "2026-11-25T18:16:43.848381+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 24092,
+        "process_name": "CodeSetup-stable-661626d0e72f97806550790a98fb87116c9db825.tmp",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "c92af8b6-b07e-4767-aa1e-0bcf39b684e5"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "991a252c-770c-4853-b746-f68cfac2f1af"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125181645332277",
+        "created_at": "2026-11-25T18:16:45.332299+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 10916,
+        "process_name": "powershell.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "991a252c-770c-4853-b746-f68cfac2f1af"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "a687aada-7abb-4d0c-9afa-b6b0fd120b4f"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125181646598059",
+        "created_at": "2026-11-25T18:16:46.598090+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 11560,
+        "process_name": "svchost.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "c23bb366-a925-461b-b6b2-da4ea429afbf"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "84dcd5a8-9aa1-4bcb-8f17-443f7332e5a5"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125181656166161",
+        "created_at": "2026-11-25T18:16:56.166223+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 24092,
+        "process_name": "CodeSetup-stable-661626d0e72f97806550790a98fb87116c9db825.tmp",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "c92af8b6-b07e-4767-aa1e-0bcf39b684e5"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "bfeba6fe-8ee3-475d-b695-2e96388f9ebd"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125181700156377",
+        "created_at": "2026-11-25T18:17:00.156412+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 29216,
+        "process_name": "powershell.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "bfeba6fe-8ee3-475d-b695-2e96388f9ebd"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "c57d1898-d40c-47e3-bea7-6151bba77871"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125182824992314",
+        "created_at": "2026-11-25T18:28:24.992345+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19396,
+        "process_name": "svchost.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "aae2173c-2a33-4855-90ce-7c8da19b1aa7"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "c2223d90-4d30-47b7-b241-8faf0724713b"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125182825628623",
+        "created_at": "2026-11-25T18:28:25.628657+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 22444,
+        "process_name": "opushutil.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "12a6eeca-1bf8-4fbc-b10a-47d2b0ff5621"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "f919c4c2-1753-4420-948d-1c696efa9aff"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125182826284293",
+        "created_at": "2026-11-25T18:28:26.284321+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 22444,
+        "process_name": "opushutil.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "12a6eeca-1bf8-4fbc-b10a-47d2b0ff5621"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "bd4dad42-eba3-43e2-9071-e8c075cb4e6c"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125182826992350",
+        "created_at": "2026-11-25T18:28:26.992380+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 22444,
+        "process_name": "opushutil.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "12a6eeca-1bf8-4fbc-b10a-47d2b0ff5621"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "657e2ba4-7104-4c03-965c-db7aabe0f89b"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125182827654390",
+        "created_at": "2026-11-25T18:28:27.654420+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 22444,
+        "process_name": "opushutil.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "12a6eeca-1bf8-4fbc-b10a-47d2b0ff5621"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "169e5c53-d5a4-445e-a246-f19200cbdf74"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125182843277721",
+        "created_at": "2026-11-25T18:28:43.277760+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 22016,
+        "process_name": "updater.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "091f1d78-e693-4ff8-befc-ae95ef3f21a2"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "f521374f-fe0c-4602-9f58-5d157adfae06"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125182844585950",
+        "created_at": "2026-11-25T18:28:44.585980+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 1608,
+        "process_name": "updater.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "604b95e0-0851-4f1f-8793-9fb7e45b88b0"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "27e6204b-6374-46c5-91fe-c94c15b4fcd4"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125182845888362",
+        "created_at": "2026-11-25T18:28:45.888392+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 4564,
+        "process_name": "updater.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "d8c8eecc-8b81-43a5-8e97-2cf2e56976dd"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "9518eb82-5aed-4c1c-a79c-fc266ed4a7f2"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125183026169733",
+        "created_at": "2026-11-25T18:30:26.169764+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 21420,
+        "process_name": null,
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "3542ebe9-c6d1-43a7-bbcb-2ec994dd5adc"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "b16d023e-e06d-4ce5-bba1-a945ad32e295"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125183029466277",
+        "created_at": "2026-11-25T18:30:29.466307+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 28696,
+        "process_name": "quickup.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "b16d023e-e06d-4ce5-bba1-a945ad32e295"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "e45fc0cd-9161-4248-b976-438befd09f0c"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125183032739400",
+        "created_at": "2026-11-25T18:30:32.739433+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 28696,
+        "process_name": "quickup.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "b16d023e-e06d-4ce5-bba1-a945ad32e295"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "49ee3b21-f95e-440c-bd90-b55f6b475c36"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125183034115417",
+        "created_at": "2026-11-25T18:30:34.115439+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 28696,
+        "process_name": "quickup.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "b16d023e-e06d-4ce5-bba1-a945ad32e295"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "7d66ce85-0f2b-4758-838b-911831eb0944"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125183040614542",
+        "created_at": "2026-11-25T18:30:40.614569+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 28696,
+        "process_name": "quickup.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "b16d023e-e06d-4ce5-bba1-a945ad32e295"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "4b1a1279-945e-4cd5-b4ee-b3e3080a3913"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125183045173992",
+        "created_at": "2026-11-25T18:30:45.174030+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 28696,
+        "process_name": null,
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "4b1a1279-945e-4cd5-b4ee-b3e3080a3913"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "d9ed3280-0f96-4c4d-9bce-735441570698"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125184340305996",
+        "created_at": "2026-11-25T18:43:40.306022+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 3552,
+        "process_name": null,
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "0ba1c0ca-b996-4faf-9029-a6af26f894b6"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "73aeccf4-9e9e-4da2-ad3b-f59e94a1d2a5"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125184527676523",
+        "created_at": "2026-11-25T18:45:27.676543+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 3552,
+        "process_name": null,
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "0ba1c0ca-b996-4faf-9029-a6af26f894b6"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "f8f96bd7-d325-4fe4-ac8c-72e560e0bd99"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125185104533790",
+        "created_at": "2026-11-25T18:51:04.533825+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 8128,
+        "process_name": "backgroundTaskHost.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "c225dc52-5cdd-4b2c-b49f-23f4b7cfbeb1"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "47346733-4a73-43af-babb-41e80dde1732"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261125185704699200",
+        "created_at": "2026-11-25T18:57:04.699237+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 12564,
+        "process_name": "svchost.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "ba71b53f-cd81-4c91-a65e-a3b2202a5fee"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "66854e91-2f34-4779-b2e8-31ae4044f4cb"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126050915277480",
+        "created_at": "2026-11-26T05:09:15.277505+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 25056,
+        "process_name": null,
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "bc9496a6-b6b4-4a88-b9de-b7163eb4db26"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "37ea2ec9-c842-4177-b140-6ed9c5bc6c5c"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126050916921688",
+        "created_at": "2026-11-26T05:09:16.921727+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 27956,
+        "process_name": "python.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "1e65b8a5-f4f0-45c9-b889-f101e7f216f8"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "d7be3f80-16a9-4020-a2ea-7d1b45c0f820"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126050918534174",
+        "created_at": "2026-11-26T05:09:18.534210+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 29332,
+        "process_name": "python.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "fb01738f-ff6e-40b8-a3ad-530e01bbda8d"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "dfc310d3-d495-4d49-8f62-d5cc1e275cec"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126050919555495",
+        "created_at": "2026-11-26T05:09:19.555522+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 29332,
+        "process_name": "python.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "fb01738f-ff6e-40b8-a3ad-530e01bbda8d"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "176548ab-008b-4171-b70d-fcd43294935b"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051002378748",
+        "created_at": "2026-11-26T05:10:02.378775+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 12912,
+        "process_name": "python.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "7c514b30-b052-442b-96ae-04b9e5eefc08"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "b1e92e5a-b23c-44f9-a8e2-d8aea9e16a8a"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051007474186",
+        "created_at": "2026-11-26T05:10:07.474218+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 15100,
+        "process_name": "python.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "b1e92e5a-b23c-44f9-a8e2-d8aea9e16a8a"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "d572b608-0d06-4cac-87fe-ee0de0445850"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051016039122",
+        "created_at": "2026-11-26T05:10:16.039164+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 15100,
+        "process_name": "python.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "b1e92e5a-b23c-44f9-a8e2-d8aea9e16a8a"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "14ea2740-bea2-4aea-af2d-cf33ae05d913"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051059220816",
+        "created_at": "2026-11-26T05:10:59.220861+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 7924,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "ef3cd7ec-a8d6-4114-b25d-da479e6a4ffd"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "3865ca90-3789-4733-84ae-6f6deef4a38c"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051100312060",
+        "created_at": "2026-11-26T05:11:00.312127+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 7924,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "ef3cd7ec-a8d6-4114-b25d-da479e6a4ffd"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "1dd512e1-5a6d-4b44-9cfd-1bf0a72712ee"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051101393352",
+        "created_at": "2026-11-26T05:11:01.393405+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 7924,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "ef3cd7ec-a8d6-4114-b25d-da479e6a4ffd"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051102432859",
+        "created_at": "2026-11-26T05:11:02.432909+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 7924,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "ef3cd7ec-a8d6-4114-b25d-da479e6a4ffd"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "220ffc90-507a-4a8e-ae91-0acf4131d20d"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051105796300",
+        "created_at": "2026-11-26T05:11:05.796349+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 7924,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "ef3cd7ec-a8d6-4114-b25d-da479e6a4ffd"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "ae9d4060-4bf8-40f1-8baa-fd4eaf55dfde"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051106926729",
+        "created_at": "2026-11-26T05:11:06.926798+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 7924,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "ef3cd7ec-a8d6-4114-b25d-da479e6a4ffd"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "5c78ccdd-3713-4232-aebb-28b7870e6c34"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051108027555",
+        "created_at": "2026-11-26T05:11:08.027600+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "18ccb503-2cc6-442b-9705-d77b27361797"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051109105848",
+        "created_at": "2026-11-26T05:11:09.105933+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 7924,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "ef3cd7ec-a8d6-4114-b25d-da479e6a4ffd"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "634d3c40-e9bb-42a7-868a-bf5decf28c72"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051110224187",
+        "created_at": "2026-11-26T05:11:10.224237+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 11508,
+        "process_name": "node.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "f3e99c86-b5a7-471c-afec-111e194c3b63"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "cdea7d70-fc55-484f-9b28-235bbb34005c"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051112461461",
+        "created_at": "2026-11-26T05:11:12.461524+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "a7bf77fe-a48c-4208-a790-cd6da6a7b36f"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051113526559",
+        "created_at": "2026-11-26T05:11:13.526616+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 11508,
+        "process_name": "node.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "f3e99c86-b5a7-471c-afec-111e194c3b63"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "01b103de-f4d1-4743-aafc-58c2507e2eb1"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051114760232",
+        "created_at": "2026-11-26T05:11:14.760317+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "23330b15-e113-42df-9154-8a9862fd68b1"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051115798064",
+        "created_at": "2026-11-26T05:11:15.798110+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 11508,
+        "process_name": "node.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "f3e99c86-b5a7-471c-afec-111e194c3b63"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "263ce360-42ee-422e-81c4-c5f32e13c287"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051116915983",
+        "created_at": "2026-11-26T05:11:16.916068+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "20a7e554-b69e-4db9-a266-283d35a380e5"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051118114349",
+        "created_at": "2026-11-26T05:11:18.114404+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "1925ba09-f421-4c3c-a778-f15e4385fce8"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051119198875",
+        "created_at": "2026-11-26T05:11:19.198927+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "329a4ea2-38f2-4a03-a384-ffd52d388c03"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051120291346",
+        "created_at": "2026-11-26T05:11:20.291403+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 7924,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "ef3cd7ec-a8d6-4114-b25d-da479e6a4ffd"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "5c0ce98a-9c07-4c96-b5e3-ca5d3ea108a6"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051121403490",
+        "created_at": "2026-11-26T05:11:21.403539+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 7924,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "ef3cd7ec-a8d6-4114-b25d-da479e6a4ffd"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "61a5e746-e441-42f8-bd1c-123c3f06b476"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051122518689",
+        "created_at": "2026-11-26T05:11:22.518740+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 7924,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "ef3cd7ec-a8d6-4114-b25d-da479e6a4ffd"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "685594bf-3dab-4a49-a93f-e6f65d007e0b"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051123609919",
+        "created_at": "2026-11-26T05:11:23.609967+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 7924,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "ef3cd7ec-a8d6-4114-b25d-da479e6a4ffd"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "a45c8e5b-6d66-4fdc-817c-b5dc158c147f"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051124683280",
+        "created_at": "2026-11-26T05:11:24.683333+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 7924,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "ef3cd7ec-a8d6-4114-b25d-da479e6a4ffd"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "d7055de4-6113-41dd-8b1b-20d86b7e5a5c"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051125735608",
+        "created_at": "2026-11-26T05:11:25.735656+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 7924,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "ef3cd7ec-a8d6-4114-b25d-da479e6a4ffd"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "32e7bc96-7394-4814-8780-49066e801cac"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051126792141",
+        "created_at": "2026-11-26T05:11:26.792191+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 7924,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "ef3cd7ec-a8d6-4114-b25d-da479e6a4ffd"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "8ae3727c-bf7f-486b-ae98-09de2dcee165"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051127904283",
+        "created_at": "2026-11-26T05:11:27.904346+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 20060,
+        "process_name": "python.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "d7be3f80-16a9-4020-a2ea-7d1b45c0f820"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "ee38e025-fb15-4669-9cae-9ad6a2e6bf42"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051128941720",
+        "created_at": "2026-11-26T05:11:28.941771+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 11508,
+        "process_name": "node.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "f3e99c86-b5a7-471c-afec-111e194c3b63"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "cd948b12-56da-448b-bbfc-02e8bf592051"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051130128671",
+        "created_at": "2026-11-26T05:11:30.128721+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "46c086f2-2aee-4af9-ac25-d5068db25d93"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051131170622",
+        "created_at": "2026-11-26T05:11:31.170678+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "e526675c-c343-4514-bd54-7002a23d773c"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051132199729",
+        "created_at": "2026-11-26T05:11:32.199784+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 20060,
+        "process_name": "python.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "d7be3f80-16a9-4020-a2ea-7d1b45c0f820"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "cc277b88-8a2b-4a47-8622-346dac6f228e"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051133290390",
+        "created_at": "2026-11-26T05:11:33.290441+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "905914e2-bfa2-450f-b6bf-54f3f70f1b37"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051134416749",
+        "created_at": "2026-11-26T05:11:34.416809+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "d0a1820f-b783-4852-ae7c-643aa2bef1b5"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051135554836",
+        "created_at": "2026-11-26T05:11:35.554893+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "369f4493-a96b-415a-afc5-b14bea1f5991"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051136696478",
+        "created_at": "2026-11-26T05:11:36.696535+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 20060,
+        "process_name": "python.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "d7be3f80-16a9-4020-a2ea-7d1b45c0f820"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "37b609b3-dc69-4794-8f87-f719bba89ed6"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051137871594",
+        "created_at": "2026-11-26T05:11:37.871667+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 11508,
+        "process_name": "node.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "f3e99c86-b5a7-471c-afec-111e194c3b63"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "db48f7be-4089-4927-8081-1555cc373790"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051138909609",
+        "created_at": "2026-11-26T05:11:38.909662+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "0ece68a2-4de6-4c22-a960-6cba9ad796b3"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051140036624",
+        "created_at": "2026-11-26T05:11:40.036683+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "52a8f087-9e98-4e01-97e1-a34e3f0d8f5d"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051141168996",
+        "created_at": "2026-11-26T05:11:41.169048+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 20060,
+        "process_name": "python.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "d7be3f80-16a9-4020-a2ea-7d1b45c0f820"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "6510fafb-4749-49ad-9652-664a9cb6be60"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051142312637",
+        "created_at": "2026-11-26T05:11:42.312684+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "f57ecd0c-38f4-4912-a390-965efc1eed27"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051143355015",
+        "created_at": "2026-11-26T05:11:43.355070+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "184e9ea8-61d2-4f27-b6af-4df826c62af9"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051144478522",
+        "created_at": "2026-11-26T05:11:44.478573+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "3a24bd95-5aaa-4770-95c7-3c0a2b384ebb"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051146692156",
+        "created_at": "2026-11-26T05:11:46.692285+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 20060,
+        "process_name": "python.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "d7be3f80-16a9-4020-a2ea-7d1b45c0f820"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "0490e695-d6be-4786-98ac-e96a32e58acc"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051147825061",
+        "created_at": "2026-11-26T05:11:47.825111+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "e088070d-6797-4430-b441-b13c93dff612"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051148949385",
+        "created_at": "2026-11-26T05:11:48.949444+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "9adf7653-cc21-48a5-9917-ac0f12ca7ab2"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051150035743",
+        "created_at": "2026-11-26T05:11:50.035804+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "bde24244-b7d7-49dc-b65c-cb1769ffbd99"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051151198193",
+        "created_at": "2026-11-26T05:11:51.198244+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "304b5503-a32b-40c5-a35f-81c1f52c384f"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051152251843",
+        "created_at": "2026-11-26T05:11:52.251896+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "36649e84-6491-4be0-8f62-fdab5821fe92"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051153342611",
+        "created_at": "2026-11-26T05:11:53.342675+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 20060,
+        "process_name": "python.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "d7be3f80-16a9-4020-a2ea-7d1b45c0f820"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "c82758e1-0876-4192-af6d-2ee67145a02d"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051154457639",
+        "created_at": "2026-11-26T05:11:54.457681+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "e4e2502b-c3ba-4766-9a3d-2512ada7566b"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051155703151",
+        "created_at": "2026-11-26T05:11:55.703205+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 11508,
+        "process_name": "node.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "f3e99c86-b5a7-471c-afec-111e194c3b63"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "d9fb9905-02fb-41d3-81ab-6c151ce036ab"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051156852483",
+        "created_at": "2026-11-26T05:11:56.852531+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "26c73394-1d3f-4a42-812b-533712eef371"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051157961702",
+        "created_at": "2026-11-26T05:11:57.961754+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "07617101-e43a-4666-bf5e-5880dd12db8f"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051159043665",
+        "created_at": "2026-11-26T05:11:59.043709+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 20060,
+        "process_name": "python.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "d7be3f80-16a9-4020-a2ea-7d1b45c0f820"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "830104f4-9026-4ac2-83a1-55a9c1a4d1c9"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051200157197",
+        "created_at": "2026-11-26T05:12:00.157303+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "bc38e97e-b33f-488c-8c2c-9ae68ba53952"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051201323866",
+        "created_at": "2026-11-26T05:12:01.323924+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "fdf1c002-2be8-47f7-afc0-5fd5849b6504"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051202484970",
+        "created_at": "2026-11-26T05:12:02.485024+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 7924,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "ef3cd7ec-a8d6-4114-b25d-da479e6a4ffd"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "d5d017e2-c557-4fa7-a342-577ed9018974"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051203678027",
+        "created_at": "2026-11-26T05:12:03.678080+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 7924,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "ef3cd7ec-a8d6-4114-b25d-da479e6a4ffd"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "a167d430-9e74-4a54-8174-22644b3f1050"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051204848088",
+        "created_at": "2026-11-26T05:12:04.848162+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "bc7e7d54-37ad-456d-a2af-7ed0af62679f"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051230872499",
+        "created_at": "2026-11-26T05:12:30.872558+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "9b34febf-9ee1-459a-af21-7b0cef798f4a"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051237805081",
+        "created_at": "2026-11-26T05:12:37.805146+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "6bb14494-7d5f-4627-ad2e-d4422d1b99c3"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051241385945",
+        "created_at": "2026-11-26T05:12:41.386012+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 20060,
+        "process_name": "python.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "d7be3f80-16a9-4020-a2ea-7d1b45c0f820"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "e69b7d13-5e99-4dc8-86b5-b9356355324d"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051246047728",
+        "created_at": "2026-11-26T05:12:46.047785+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 7924,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "ef3cd7ec-a8d6-4114-b25d-da479e6a4ffd"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "bfae0d8a-66cd-40df-845c-02ccac01aed7"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051247244111",
+        "created_at": "2026-11-26T05:12:47.244190+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 27104,
+        "process_name": "updater.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "bfae0d8a-66cd-40df-845c-02ccac01aed7"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "451a63be-8911-4b4e-8552-999daaa11b64"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051249536991",
+        "created_at": "2026-11-26T05:12:49.537043+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 12576,
+        "process_name": "updater.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "e21c40c7-dcd7-45e6-8b00-60b53d613df0"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "2e0f6c05-91bb-4d0d-82f4-8505ca0748ff"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051250661065",
+        "created_at": "2026-11-26T05:12:50.661115+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "3ac8861d-7e9e-4fc6-b3b5-9b6a08412abb"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051251816142",
+        "created_at": "2026-11-26T05:12:51.816217+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 20060,
+        "process_name": "python.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "d7be3f80-16a9-4020-a2ea-7d1b45c0f820"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "16ef5d35-7a48-4fb2-843d-2c11bf4641ca"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051252915550",
+        "created_at": "2026-11-26T05:12:52.915613+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 18908,
+        "process_name": "updater.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "351dcf7f-dba3-4327-86be-3b293d5be263"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "71ac60e2-68d0-4a63-b128-e50c66ee9a3e"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051254092803",
+        "created_at": "2026-11-26T05:12:54.092848+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 11904,
+        "process_name": "updater.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "22b07e24-eb1b-4eeb-b9c8-b78507ff8016"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "bcbf9c09-89f8-4f4e-82b3-ba5f5f4c6044"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051255247120",
+        "created_at": "2026-11-26T05:12:55.247201+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 20060,
+        "process_name": "python.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "d7be3f80-16a9-4020-a2ea-7d1b45c0f820"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "d5818350-c9f3-49c8-96c7-b2f513dfe2c4"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051257523442",
+        "created_at": "2026-11-26T05:12:57.523501+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "c3fc49fc-aa00-4890-ae43-f47c8d6ea0da"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051259730311",
+        "created_at": "2026-11-26T05:12:59.730364+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 16508,
+        "process_name": "updater.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "03711de6-b67d-436a-9f5f-1b3e3e9a9906"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "ecaf698d-18dc-4279-8d21-0e49a70bd8ac"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051300922880",
+        "created_at": "2026-11-26T05:13:00.922952+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "24af2477-29ac-4fd5-a438-1eefdb3805ee"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051302084084",
+        "created_at": "2026-11-26T05:13:02.084152+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 20060,
+        "process_name": "python.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "d7be3f80-16a9-4020-a2ea-7d1b45c0f820"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "0d4f21c3-8d22-434f-8327-e601124a9934"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051312004494",
+        "created_at": "2026-11-26T05:13:12.004549+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 20060,
+        "process_name": "python.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "d7be3f80-16a9-4020-a2ea-7d1b45c0f820"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "91d50622-3b23-47b9-aae2-462a0eb7f14b"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051313099475",
+        "created_at": "2026-11-26T05:13:13.099526+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "fed261b9-0886-4d9b-a3dc-b6f0ce5b0e04"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051314327759",
+        "created_at": "2026-11-26T05:13:14.327820+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "fd82dfab-97e0-41f9-8760-c19d8fc78fcd"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051316780274",
+        "created_at": "2026-11-26T05:13:16.780360+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 20060,
+        "process_name": "python.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "d7be3f80-16a9-4020-a2ea-7d1b45c0f820"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "569e2141-0b1c-4f1e-a1ac-bbde5991e51d"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051318958595",
+        "created_at": "2026-11-26T05:13:18.958647+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 20060,
+        "process_name": "python.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "d7be3f80-16a9-4020-a2ea-7d1b45c0f820"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "45a5de18-a565-4d93-8866-eb76401d59ad"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051320047431",
+        "created_at": "2026-11-26T05:13:20.047525+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "f3242705-991b-4052-99c2-8e6496fb7be6"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051321178133",
+        "created_at": "2026-11-26T05:13:21.178188+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 20060,
+        "process_name": "python.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "d7be3f80-16a9-4020-a2ea-7d1b45c0f820"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "3c3fe0e6-8a41-47b1-b6c7-e7d277ff77c1"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051322238274",
+        "created_at": "2026-11-26T05:13:22.238319+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "8e940dfd-d24c-4f4c-8fd8-f34003585f1a"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051324573583",
+        "created_at": "2026-11-26T05:13:24.573631+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "5c6c7b7f-e2b7-4a64-bb70-033b48be236a"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051326727489",
+        "created_at": "2026-11-26T05:13:26.727541+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 20060,
+        "process_name": "python.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "d7be3f80-16a9-4020-a2ea-7d1b45c0f820"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "f0c7f2cc-3c4c-409b-a657-78bba76e37dd"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051331180784",
+        "created_at": "2026-11-26T05:13:31.180845+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "3991ead3-d8b2-4c39-9195-304aa6e070d4"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051333332571",
+        "created_at": "2026-11-26T05:13:33.332618+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 20060,
+        "process_name": "python.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "d7be3f80-16a9-4020-a2ea-7d1b45c0f820"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "0d1fd069-2727-4983-9518-f4ea30894b8e"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051338141680",
+        "created_at": "2026-11-26T05:13:38.141774+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "d8cca38e-80be-46ac-8e00-724701f79312"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051339248684",
+        "created_at": "2026-11-26T05:13:39.248727+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 20060,
+        "process_name": "python.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "d7be3f80-16a9-4020-a2ea-7d1b45c0f820"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "4187ac2e-e823-4f86-8da7-c0a09bb4886c"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051343691280",
+        "created_at": "2026-11-26T05:13:43.691334+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "09c9843c-11bc-4a2b-8a3d-06fa904de5c3"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051344793504",
+        "created_at": "2026-11-26T05:13:44.793557+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "41618526-48e3-4800-8a6f-f14976988ff2"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051345885361",
+        "created_at": "2026-11-26T05:13:45.885410+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "e984bea1-d233-4f21-97cb-28b07bc35096"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051346962422",
+        "created_at": "2026-11-26T05:13:46.962527+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 20060,
+        "process_name": "python.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "d7be3f80-16a9-4020-a2ea-7d1b45c0f820"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "f451e9df-12a6-4e7c-948c-72398ee5aed6"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051349132654",
+        "created_at": "2026-11-26T05:13:49.132705+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "7a2f0514-dce7-4acd-ac0b-7d75558b569f"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051350181082",
+        "created_at": "2026-11-26T05:13:50.181130+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "ae254c0f-683d-448b-832e-9ae4999136e4"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051353566342",
+        "created_at": "2026-11-26T05:13:53.566440+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "24e235a2-44c5-4d52-9520-85472c9e1ea0"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051356901492",
+        "created_at": "2026-11-26T05:13:56.901542+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "e9f807de-ae20-4323-9086-5113a15f3b2e"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051359259701",
+        "created_at": "2026-11-26T05:13:59.259794+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 20060,
+        "process_name": "python.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "d7be3f80-16a9-4020-a2ea-7d1b45c0f820"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "28e13fda-7811-4e35-8fe0-8352cfffb424"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051400367032",
+        "created_at": "2026-11-26T05:14:00.367084+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 20060,
+        "process_name": "python.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "d7be3f80-16a9-4020-a2ea-7d1b45c0f820"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "129ba2a9-2355-4cd1-a1cb-82d7e72fc1d4"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051403596060",
+        "created_at": "2026-11-26T05:14:03.596113+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "9a6a8e15-de30-4957-8f05-29b813d80938"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051404697329",
+        "created_at": "2026-11-26T05:14:04.697392+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 20060,
+        "process_name": "python.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "d7be3f80-16a9-4020-a2ea-7d1b45c0f820"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "0d15d080-b27a-422a-96f9-0271de80a67f"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051405811353",
+        "created_at": "2026-11-26T05:14:05.811401+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 20060,
+        "process_name": "python.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "d7be3f80-16a9-4020-a2ea-7d1b45c0f820"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "40bbc934-0a92-4ef0-bf26-3d4c9d3a1a5a"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051406936657",
+        "created_at": "2026-11-26T05:14:06.936711+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "a5ee75a2-52da-4ca8-a20b-aecf835ec276"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051411261908",
+        "created_at": "2026-11-26T05:14:11.261961+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 19032,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "6d292ef6-a8d8-4f5b-ac15-ac1c0510ddcb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "7b0e2a7b-9f95-4ffb-8b56-b05ed638358a"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051423418431",
+        "created_at": "2026-11-26T05:14:23.418477+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 7924,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "ef3cd7ec-a8d6-4114-b25d-da479e6a4ffd"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "24daac08-ac3a-4eae-b303-6101f9f55e50"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051424637163",
+        "created_at": "2026-11-26T05:14:24.637213+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 7924,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "ef3cd7ec-a8d6-4114-b25d-da479e6a4ffd"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "c4d060e6-4e2d-4060-9f41-aea4f6c9b022"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051500286652",
+        "created_at": "2026-11-26T05:15:00.286705+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 14144,
+        "process_name": null,
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "81aaf2fc-f102-460a-9c19-dc1849be4084"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "f51a3408-b959-46c6-aa8e-fb5811a6fefb"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051501540151",
+        "created_at": "2026-11-26T05:15:01.540226+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 7924,
+        "process_name": "chrome.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "ef3cd7ec-a8d6-4114-b25d-da479e6a4ffd"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "0774c125-a822-4d27-91d8-4997d5354113"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051506146409",
+        "created_at": "2026-11-26T05:15:06.146465+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 11400,
+        "process_name": "quickup.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "f51a3408-b959-46c6-aa8e-fb5811a6fefb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "27459319-f84f-4ab0-a37e-1f968d58a179"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051518676917",
+        "created_at": "2026-11-26T05:15:18.676980+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 11400,
+        "process_name": "quickup.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "f51a3408-b959-46c6-aa8e-fb5811a6fefb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "9e3c9383-51b3-4f47-9cc3-f81e513c4d07"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051528732801",
+        "created_at": "2026-11-26T05:15:28.732851+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 11400,
+        "process_name": "quickup.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "f51a3408-b959-46c6-aa8e-fb5811a6fefb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "345cf862-0fa2-44c7-9f7c-590d342449e6"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051534703685",
+        "created_at": "2026-11-26T05:15:34.703739+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 11400,
+        "process_name": "quickup.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "f51a3408-b959-46c6-aa8e-fb5811a6fefb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "597efd70-eccc-46bb-b037-ccfde18a8430"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051546292278",
+        "created_at": "2026-11-26T05:15:46.292338+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 11400,
+        "process_name": "quickup.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "f51a3408-b959-46c6-aa8e-fb5811a6fefb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "bbf1c016-66fb-4511-b646-a18a0f5f9ea6"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051548553366",
+        "created_at": "2026-11-26T05:15:48.553412+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 11400,
+        "process_name": "quickup.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "f51a3408-b959-46c6-aa8e-fb5811a6fefb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "f0d97c8d-0862-48d9-b998-ea87111bbd73"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051556630941",
+        "created_at": "2026-11-26T05:15:56.630995+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 11400,
+        "process_name": "quickup.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "f51a3408-b959-46c6-aa8e-fb5811a6fefb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "497219ed-380b-4528-af79-c6ad40419053"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051603434105",
+        "created_at": "2026-11-26T05:16:03.434162+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 11400,
+        "process_name": "quickup.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "f51a3408-b959-46c6-aa8e-fb5811a6fefb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "3ac30fe2-4cdf-46a1-84e7-3ed9db2615ef"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051606993356",
+        "created_at": "2026-11-26T05:16:06.993416+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 11400,
+        "process_name": "quickup.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "f51a3408-b959-46c6-aa8e-fb5811a6fefb"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "eca5bccc-f5e6-491f-b562-fe45979e9a70"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051639880306",
+        "created_at": "2026-11-26T05:16:39.880355+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 11400,
+        "process_name": null,
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "eca5bccc-f5e6-491f-b562-fe45979e9a70"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "48f633b4-979a-4dd8-aaa1-ac1877e20491"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051642178313",
+        "created_at": "2026-11-26T05:16:42.178373+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 23644,
+        "process_name": "scanner.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "86138120-5cb8-40bc-9e3d-5f11681eb80a"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "4f3bed97-3705-4f05-90e1-8031b954b842"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051644493203",
+        "created_at": "2026-11-26T05:16:44.493259+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 23644,
+        "process_name": "scanner.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "86138120-5cb8-40bc-9e3d-5f11681eb80a"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "ef5a1e22-79f7-4ade-89ea-bac73bb9b526"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051652510190",
+        "created_at": "2026-11-26T05:16:52.510239+00:00",
+        "chain_type": "PROCESS_TO_NETWORK",
+        "root_pid": 22896,
+        "process_name": "quickup.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Process started",
+                "event_id": "48f633b4-979a-4dd8-aaa1-ac1877e20491"
+            },
+            {
+                "type": "NETWORK_CONNECTION",
+                "description": "Process established a network connection",
+                "event_id": "0e68648d-c964-4ab2-ae42-88d6ed03257f"
+            }
+        ]
+    },
+    {
+        "chain_id": "CHAIN-20261126051822138431",
+        "created_at": "2026-11-26T05:18:22.138482+00:00",
+        "chain_type": "PARENT_CHILD_ACTIVITY",
+        "root_pid": 21728,
+        "process_name": "qhpisvr.exe",
+        "stage_count": 2,
+        "stages": [
+            {
+                "type": "PROCESS_STARTED",
+                "description": "Parent process observed",
+                "event_id": "8cae24f4-ae6a-48c0-ab81-c70d73fa2d13"
+            },
+            {
+                "type": "CHILD_PROCESS_STARTED",
+                "description": "Child process observed",
+                "event_id": "be45f88f-ef6d-4f45-b877-aed30311d6b9"
+            }
+        ]
+    }
+]
